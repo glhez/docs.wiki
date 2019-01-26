@@ -2,20 +2,20 @@
 
 - [Documentations générales, inclassables et liens](#docs1)
 - Langages
-  - [Java](Java.md)
-- [Base de données](Base-de-données.md)
-  - [SQL et PL/SQL](SQL-et-PL-SQL.md)
+  - [Java](Java)
+- [Base de données](Base-de-données)
+  - [SQL et PL/SQL](SQL-et-PL-SQL)
 - Outils
-  - [GIT](GIT.md)
-  - [Proxy](Proxy.md)
-  - [VIM](VIM.md)
-  - [sed](SED.md)
-  - [SSH et Pitty](SSH-et-Putty.md)
+  - [GIT](GIT)
+  - [Proxy](Proxy)
+  - [VIM](VIM)
+  - [sed](SED)
+  - [SSH et Pitty](SSH-et-Putty)
 - Systèmes d'exploitation
-  - [Windows](Windows.md)
-  - [Linux](Linux.md)
+  - [Windows](Windows)
+  - [Linux](Linux)
 - Serveur
-  - [Weblogic](Weblogic.md)
+  - [Weblogic](Weblogic)
 
 ## Général <span id="docs1"></span>
 
