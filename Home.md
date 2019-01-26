@@ -315,7 +315,7 @@ Voir également : [Windows](Windows).
 <span id="gldocs-sshputty"></span>
 
 **Documentations**
-- [SSH et Putty](SSH et Putty)
+- [SSH et Putty](SSH%20et%20Putty)
 - [Activer l’authentification en 2 étapes pour votre serveur SSH](https://korben.info/activer-lauthentification-2-etapes-serveur-ssh.html)
 
 **Outils**
@@ -336,7 +336,7 @@ Voir également : [Windows](Windows).
 - [gitweb + apache + gentoo](http://www.philsergi.com/2008/04/gitweb-apache-gentoo.html)
 - [From a shell script, how can I filter out files matching .gitignore?](https://stackoverflow.com/questions/50911411/from-a-shell-script-how-can-i-filter-out-files-matching-gitignore/50912686?noredirect=1#comment95526498_50912686) (et la commande `git check-ignore` qui affiche tous les fichiers matchant une règle d'un fichier `.gitignore`, mais qui n'indique pas si le fichier sera ignoré !).
 
-Voir également : [Git](git.md).
+Voir également : [Git](GIT).
 
 # Hardware / PC
 <span id="gldocs-hardware"></span>
