@@ -1,11 +1,8 @@
-# SQL et PL/SQL
-
 **Note:** cela concerne principalement Oracle 11g (et ultérieur).
 
+# Utilisation de `with` ([CTE](https://duckduckgo.com/?q=CTE+with+&t=ffsb&ia=web))
 
-## Utilisation de `with`
-
-Avec Oracle, il est possible d'utiliser `with` pour calculer des tables temporaires pour découper une grosse requête:
+Il est possible d'utiliser `with` pour calculer des tables temporaires pour découper une grosse requête:
 
 ```
 with
@@ -21,8 +18,7 @@ with
   from b
 ```
 
-D'un point de vue technique, Oracle déclare une table (dans l'exemple `a` et `b`) sur le `tablespace` temporaire qui
-peut être par la suite réutilisée.
+# PL/SQL 
 
 ## Utilisation des ROWTYPE avec `out`:
 
@@ -138,7 +134,7 @@ Un indéniable avantage est la lisibilité au niveau de l'intention qu'un `count
     
 ## Exceptions
 
-Eviter ceci:
+Éviter ceci:
 
     begin
       select * into t_row from employees where id = 1;
@@ -149,7 +145,7 @@ Eviter ceci:
   
 Dans ce cas, on perds la stacktrace de l'exception.
 
-On peut utiliser `dbms_utility.format_error_backtrace` pour la logguer.
+On peut utiliser `dbms_utility.format_error_backtrace` pour la loguer.
 
 Voir: [FORMAT_CALL_STACK](https://docs.oracle.com/cd/B19306_01/appdev.102/b14258/d_util.htm#i997163)
 
