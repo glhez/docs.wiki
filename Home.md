@@ -1,4 +1,5 @@
-# <span id="gldocs-general">Général</span>
+# Général
+<span id="gldocs-general"></span>
 
 **Vie privée**
 
@@ -68,7 +69,8 @@
 
 - [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
 
-# <span id="gldocs-webdev">Développement Web</span>
+# Développement Web
+<span id="gldocs-webdev"></span>
 
 **Outils**
 
@@ -127,7 +129,8 @@
   - [absolute_redirect](http://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)
 
 
-# <span id="gldocs-webndev">Développement Java / Scala / C++ (etc)</span>
+# Développement Java / Scala / C++ (etc)
+<span id="gldocs-webndev"></span>
 
 **Maven (principalement des plugins)**
 
@@ -223,7 +226,8 @@
 
 Voir également: [Java](java.md), [SQL](sql.md).
 
-# <span id="gldocs-bash">Bash and Shell programming</span>
+# Bash and Shell programming
+<span id="gldocs-bash"></span>
 
 **Bash**
 
@@ -246,7 +250,8 @@ Voir également: [Java](java.md), [SQL](sql.md).
 
 - [Sed - An Introduction and tutorial](http://www.grymoire.com/Unix/Sed.html#uh-nl)
 
-# <span id="gldocs-linux">Linux</span>
+# Linux
+<span id="gldocs-linux"></span>
 
 **General**
 
@@ -292,7 +297,8 @@ Voir également: [Java](java.md), [SQL](sql.md).
 
 Voir également : [Linux](Linux).
 
-# <span id="gldocs-windows">Windows</span>
+# Windows
+<span id="gldocs-windows"></span>
 
 **Documentations**
 
@@ -305,7 +311,8 @@ Voir également : [Linux](Linux).
 
 Voir également : [Windows](Windows).
 
-# <span id="gldocs-sshputty">SSH et Putty</span>
+# SSH et Putty
+<span id="gldocs-sshputty"></span>
 
 **Documentations**
 - [SSH et Putty](SSH et Putty)
@@ -315,7 +322,8 @@ Voir également : [Windows](Windows).
 - [SSH Keybox](http://sshkeybox.com/)
 - [Kitty](http://kitty.9bis.net/) (fork de putty)
 
-# GIT <span id="gldocs-git"></span>
+# GIT
+<span id="gldocs-git"></span>
 
 **Outils**
 
@@ -330,7 +338,8 @@ Voir également : [Windows](Windows).
 
 Voir également : [Git](git.md).
 
-# <span id="gldocs-hardware">Hardware / PC</span>
+# Hardware / PC
+<span id="gldocs-hardware"></span>
 
 **Monter un PC**
 
@@ -338,7 +347,8 @@ Voir également : [Git](git.md).
 - [PC Custom Builder - Compatible Computer Hardware](http://www.pc-specs.com/pc-custom-builder)
 - [eXtreme Power Supply Calculator](http://outervision.com/power-supply-calculator)
 
-# <span id="gldocs-games">Jeux et algorithmes</span>
+# Jeux et algorithmes
+<span id="gldocs-games"></span>
 
 - [Map representations (From Amit’s Thoughts on Pathfinding)](http://theory.stanford.edu/%7Eamitp/GameProgramming/MapRepresentations.html)
 - [A Comparison of High-Level Approaches for Speeding Up Pathfinding](https://aaai.org/ocs/index.php/AIIDE/AIIDE10/paper/view/2139/2547)
