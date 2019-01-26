@@ -2,18 +2,20 @@
 
 - [Documentations générales, inclassables et liens](#docs1)
 - Langages
-  - [Java](java.md) ([Weblogic](weblogic.md))
-- [Base de données](database.md)
-  - [SQL et PL/SQL](sql.md)
+  - [Java](Java.md)
+- [Base de données](Base-de-données.md)
+  - [SQL et PL/SQL](SQL-et-PL-SQL.md)
 - Outils
-  - [GIT](git.md)
-  - [Proxy](proxy.md)
-  - [VIM](vim.md)
-  - [sed](sed.md)
-  - [SSH et Pitty](ssh_and_putty.md)
-- Système d'exploitations
-  - [Windows](windows.md)
-  - [Linux](linux.md)
+  - [GIT](GIT.md)
+  - [Proxy](Proxy.md)
+  - [VIM](VIM.md)
+  - [sed](SED.md)
+  - [SSH et Pitty](SSH-et-Putty.md)
+- Systèmes d'exploitation
+  - [Windows](Windows.md)
+  - [Linux](Linux.md)
+- Serveur
+  - [Weblogic](Weblogic.md)
 
 ## Général <span id="docs1"></span>
 
@@ -207,6 +209,9 @@
   - [Arrays of Wisdom of the Ancients](https://shipilev.net/blog/2016/arrays-wisdom-ancients/)
   - [Java 11 HTTP/2 API Tutorial](https://blog.codefx.org/java/http-2-api-tutorial/)
   - [Running Java as a script (Scripting Java 11, Shebang And All)](https://blog.codefx.org/java/scripting-java-shebang/)
+  - [JVM Anatomy Park #22: Safepoint Polls](https://shipilev.net/jvm-anatomy-park/22-safepoint-polls/)
+    - [Empty methods noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54001417/empty-methods-noticeably-slower-in-java-11-than-java-8)
+    - [Consuming stack traces noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54008778/consuming-stack-traces-noticeably-slower-in-java-11-than-java-8)
 - Présentations
   - [JDK 9: the performance bits or why you would really want to upgrade to Java 9 by Dmitry Vyazelenko](https://www.youtube.com/watch?v=s31xjuWcD54&list=PL8mwveq-6sKZdfKEji7rpLkKZbbcMSCjr&index=7) (Voxxed Days Zurich 2018)
 
