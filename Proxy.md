@@ -2,7 +2,7 @@
 
 A télécharger : [CNTLM](http://cntlm.sourceforge.net/)
 
-CNTLM permet de créer un serveur proxy en local forwardant vers un proxy NTLM. Le but étant
+CNTLM permet de créer un serveur proxy en local redirigeant vers un proxy NTLM. Le but étant
 de permettre à des applications ne connaissant pas le protocole de proxy NTLM de quand même
 pouvoir se connecter via un proxy.
 
@@ -21,7 +21,7 @@ faire via Bash. En fait, CNTLM ne va pas apprécier les chemins POSIX `/c/progra
 
 - `-v` active le mode verbeux
 - `-l <port>` définit le port local proxy
-- `-f` permet à CNTLM de rester en foreground (à toujours utiliser)
+- `-f` permet à CNTLM de rester en avant plan (à toujours utiliser)
 - `<url>:<port>` indique le proxy CNTLM visé
 
 Il suffit ensuite d'utiliser ce proxy dans les applications.
@@ -37,7 +37,7 @@ et domaine, puis :
 - L'option `-M` permet de vérifier qu'on accède bien à google.fr
 - L'option `-H` affiche une configuration NTLMv2 permettant de ne pas avoir le mot de passe
  utilisateur en clair tout en conservant la connexion utilisateur. Il faudra ensuite recopier
- ce paramètrage dans cntlm.ini.
+ ce paramétrage dans cntlm.ini.
 
 # Android
 
@@ -51,10 +51,10 @@ téléphone soit reconnu en lançant la commande suivante :
     adb devices
 
 Une fois l'appareil reconnu, et un serveur proxy installé dessus, il est ensuite possible 
-de forwarder des ports locaux de/vers les ports du téléphone.
+de rediriger des ports locaux de/vers les ports du téléphone.
 
     adb forward tcp:3128 tcp:56540
 
-Ce qui forward le port 56540 du device vers le port 3128 du PC.
+Ce qui redirige le port 56540 de l'appareil vers le port 3128 du PC.
 
 - [Drivers Samsung](http://developer.samsung.com/technical-doc/view.do?v=T000000117)
