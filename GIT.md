@@ -1,13 +1,11 @@
-# GIT
-
-## Liens
+# Liens
 
 - [Ignorer des fichiers](https://help.github.com/articles/ignoring-files/)
 - [Fonctionnement de GIT](http://git-scm.com/book/en/v2/Git-Internals-Git-Objects)
 - [Supprimer une ref de backup après un `git filter-branch`](https://stackoverflow.com/questions/7654822/remove-refs-original-heads-master-from-git-repo-after-filter-branch-tree-filte) : `git update-ref -d refs/original/refs/heads/master`
 - [Lister les fichiers d'un commit](https://stackoverflow.com/questions/424071/list-all-the-files-for-a-commit-in-git) : `git diff-tree --no-commit-id --name-only -r <commit>`
 
-## Recupérer des commits "unreachable"
+# Récupérer des commits "unreachable"
 
     git fsck --unreachable --lost-found | \
          grep commit | \
@@ -19,13 +17,13 @@
 
 Voir [Stackoverflow](https://stackoverflow.com/questions/8498471/find-all-dangling-commits-with-a-given-ancestor-git).
 
-## Faire des diff sans wrapper
+# Faire des diff sans wrapper
 
 ```
 GIT_PAGER='less -FRSX' git diff ...
 ```
 
-## Nettoyage
+# Nettoyage
 
 Faire partir les reflogs inutilisés :
 
@@ -40,7 +38,7 @@ Et supprimer les objets inutilisés :
     git gc --aggressive --prune='0 days'
 ```
 
-## Configuration de git
+# Configuration de git
 
 Pour le proxy :
 
@@ -57,7 +55,7 @@ la configuration `credential.helper` (qui peut être locale ou globale).
 
         git config --global credential.helper store     
 
-## Changer l'auteur ou le committer
+# Changer l'auteur ou le committer
 
 ```
 git filter-branch --commit-filter '
@@ -74,7 +72,7 @@ git filter-branch --commit-filter '
 ' -- "$@"
 ```
 
-## Changer le nom de l'utilisateur et son email en local
+# Changer le nom de l'utilisateur et son email en local (au niveau du repo seulement)
 
 ```
 git config --local user.name 'Foo Bar'
@@ -93,7 +91,11 @@ git filter-branch --commit-filter '
 ' --  "$@"
 ```
 
-## Positionner l'indicateur _executable_ sur un fichier Bash/etc
+# Positionner l'indicateur _executable_ sur un fichier Bash/etc
+
+```
+git add --chmod=+x file
+```
 
 Voir cette réponse : [How to create file execute mode permissions in Git on Windows?](https://stackoverflow.com/questions/21691202/how-to-create-file-execute-mode-permissions-in-git-on-windows)
 
