@@ -1,7 +1,4 @@
-Proxy
-=====
-
-## CNTLM
+# CNTLM
 
 A télécharger : [CNTLM](http://cntlm.sourceforge.net/)
 
@@ -12,13 +9,13 @@ pouvoir se connecter via un proxy.
 C'est donc un outil très utile en environnement fermé (eg: entreprises qui bloquent des CDN
 comme github mais pas des sites "people").
 
-### Git for Windows / MSYS2
+## Git for Windows / MSYS2
 
 Il est recommandé d'aller dans le dossier de CNTLM, puis de lancer `cmd`, plutôt que de le
 faire via Bash. En fait, CNTLM ne va pas apprécier les chemins POSIX `/c/program files`.
 
 
-### Tester le proxy
+## Tester le proxy
 
     cntlm -v -l 17444 -f <url>:<port>
 
@@ -30,7 +27,7 @@ faire via Bash. En fait, CNTLM ne va pas apprécier les chemins POSIX `/c/progra
 Il suffit ensuite d'utiliser ce proxy dans les applications.
 
 
-### Configuration (cntlm.ini)
+## Configuration (cntlm.ini)
 
 Il faut configurer le fichier cntlm.ini de sorte à avoir le bon proxy, le bon utilisateur
 et domaine, puis :
@@ -42,7 +39,7 @@ et domaine, puis :
  utilisateur en clair tout en conservant la connexion utilisateur. Il faudra ensuite recopier
  ce paramètrage dans cntlm.ini.
 
-## Android
+# Android
 
 Plutôt que d'installer le téléphone en tant que modem USB, il est possible d'utiliser les 
 outils de debug d'Android pour faire du _bridge_ en utilisant un proxy Android et en 
