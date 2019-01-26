@@ -1,6 +1,4 @@
-# Windows
-
-## Restaurer les permissions par défaut sous Windows
+# Restaurer les permissions par défaut sous Windows
 
 Avec une console admin, faire un `icacls <dossier> /reset /C /T`
 
