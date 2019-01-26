@@ -10,7 +10,7 @@
   - [Proxy](Proxy)
   - [VIM](VIM)
   - [sed](SED)
-  - [SSH et Pitty](SSH-et-Putty)
+  - [SSH et Putty](SSH-et-Putty)
 - Systèmes d'exploitation
   - [Windows](Windows)
   - [Linux](Linux)
