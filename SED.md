@@ -1,5 +1,3 @@
-# SED
-
 **Note :** chaque script doit être sauvegardée et peut être utilisé ainsi:
 
 ```
@@ -9,14 +7,14 @@ sed -r -f /path/to/script.sed [...]
 Il est intéressant de noter que KDiff3 permet d'utiliser une précommande pour nettoyer les fichiers avant
 d'appliquer l'analyse des diffs. `sed` (ou même `awk`) est toute indiquée dans ce cas là.
 
-## Remplacer les tabulations par des espaces
+# Remplacer les tabulations par des espaces
 
 ```
 # remove tab  
 s/\t/  /g
 ```
 
-## Nettoyer un fichier properties
+# Nettoyer un fichier properties
 
 ```
 # remove tab  
