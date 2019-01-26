@@ -1,6 +1,4 @@
-# Vim
-
-## Afficher les caractères cachés
+# Afficher les caractères cachés
 
     :set list
 
