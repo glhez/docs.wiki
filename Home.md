@@ -1,23 +1,4 @@
-# Index
-
-- [Documentations générales, inclassables et liens](#docs1)
-- Langages
-  - [Java](Java)
-- [Base de données](Base-de-données)
-  - [SQL et PL/SQL](SQL-et-PL-SQL)
-- Outils
-  - [GIT](GIT)
-  - [Proxy](Proxy)
-  - [VIM](VIM)
-  - [sed](SED)
-  - [SSH et Putty](SSH-et-Putty)
-- Systèmes d'exploitation
-  - [Windows](Windows)
-  - [Linux](Linux)
-- Serveur
-  - [Weblogic](Weblogic)
-
-## Général <span id="docs1"></span>
+# Général <span id="gldocs-general"></span>
 
 **Vie privée**
 
@@ -87,7 +68,7 @@
 
 - [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
 
-## Développement Web
+# Développement Web <span id="gldocs-webdev"></span>
 
 **Outils**
 
@@ -146,7 +127,7 @@
   - [absolute_redirect](http://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)
 
 
-## Développement Java / Scala / C++ (etc)
+# Développement Java / Scala / C++ (etc) <span id="gldocs-webndev"></span>
 
 **Maven (principalement des plugins)**
 
@@ -242,7 +223,7 @@
 
 Voir également: [Java](java.md), [SQL](sql.md).
 
-## Bash and Shell programming
+# Bash and Shell programming <span id="gldocs-bash"></span>
 
 **Bash**
 
@@ -265,7 +246,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 
 - [Sed - An Introduction and tutorial](http://www.grymoire.com/Unix/Sed.html#uh-nl)
 
-## Linux
+# Linux <span id="gldocs-linux"></span>
 
 **General**
 
@@ -309,9 +290,9 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [DracOS Linux](https://dracos-linux.org/) : Lightweight and Powerful Penetration Testing OS
 - [Linux Kodachi](https://www.digi77.com/linux-kodachi/) : The Secure OS
 
-Voir également : [Linux](linux.md).
+Voir également : [Linux](Linux).
 
-## Windows
+# Windows <span id="gldocs-windows"></span>
 
 **Documentations**
 
@@ -322,19 +303,19 @@ Voir également : [Linux](linux.md).
 - [Comment autoriser le lancement de certains logiciels avec les droits Admin sans avoir à donner son mot de passe Administrateur ?](http://korben.info/autoriser-lancement-de-certains-logiciels-droits-admin-a-donner-de-passe-administrateur.html)
 - [Blackbird](http://getblackbird.net/) _Windows privacy, security and performance_ (plus maitenu ?)
 
-Voir également : [Windows](windows.md).
+Voir également : [Windows](Windows).
 
-## SSH et Putty
+# SSH et Putty <span id="gldocs-sshputty"></span>
 
 **Documentations**
-- [SSH et Putty](ssh_and_putty.vm)
+- [SSH et Putty](SSH et Putty)
 - [Activer l’authentification en 2 étapes pour votre serveur SSH](https://korben.info/activer-lauthentification-2-etapes-serveur-ssh.html)
 
 **Outils**
 - [SSH Keybox](http://sshkeybox.com/)
 - [Kitty](http://kitty.9bis.net/) (fork de putty)
 
-## Git
+# GIT <span id="gldocs-git"></span>
 
 **Outils**
 
@@ -348,7 +329,7 @@ Voir également : [Windows](windows.md).
 
 Voir également : [Git](git.md).
 
-## Hardware / PC
+# Hardware / PC <span id="gldocs-hardware"></span>
 
 **Monter un PC**
 
@@ -356,7 +337,7 @@ Voir également : [Git](git.md).
 - [PC Custom Builder - Compatible Computer Hardware](http://www.pc-specs.com/pc-custom-builder)
 - [eXtreme Power Supply Calculator](http://outervision.com/power-supply-calculator)
 
-## Jeux et algorithmes
+# Jeux et algorithmes <span id="gldocs-games"></span>
 
 - [Map representations (From Amit’s Thoughts on Pathfinding)](http://theory.stanford.edu/%7Eamitp/GameProgramming/MapRepresentations.html)
 - [A Comparison of High-Level Approaches for Speeding Up Pathfinding](https://aaai.org/ocs/index.php/AIIDE/AIIDE10/paper/view/2139/2547)
