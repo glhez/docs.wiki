@@ -1,12 +1,9 @@
-# Java
-
-## Configuration de JAVA_OPTS ou des paramètres VM dans les IDE
+# Configuration de JAVA_OPTS ou des paramètres VM dans les IDE
 
 Sur chaque JVM lancée, ne pas oublier d'ajouter `-XX:+UnlockCommercialFeatures -XX:+FlightRecorder` ce qui permet à 
   `jmc` d'aller scruter la JVM.
 
-
-## Utiliser [JaCoCo][1] avec Weblogic pour vérifier la couverture de code
+# Utiliser [JaCoCo][1] avec Weblogic pour vérifier la couverture de code
 
 
 ```
@@ -32,9 +29,9 @@ La couverture de code peut ne pas s'écrire à la fin d'éxecution de la JVM. Si
 Il faut préfixer la commande par `-J` (voir exemple pour Weblogic).
 
 
-## Batch
+# Batch
 
-### Rajouter des sauts de lignes tous les N caractères dans un gros fichier
+## Rajouter des sauts de lignes tous les N caractères dans un gros fichier
 
 Le code ci-dessous (Java 7) fera l'affaire :
 
@@ -80,11 +77,11 @@ par ligne. Le caractère de saut de ligne utilisé est le LF.
 
 [1]: http://www.jacoco.org/jacoco/index.html
 
-## Debug
+# Debug
 
-### Detail Formatter
+## Detail Formatter
 
-#### java.lang.Class
+### java.lang.Class
 
 Affiche des informations utiles sur une classe Java :
 
@@ -107,11 +104,9 @@ return sb.toString();
 ```
 
 
-### Expression
+## Expression
 
-#### Sauvegarder dans un fichier
-
-
+### Sauvegarder dans un fichier
 
 **Java 6 + CommonsIO: **
 
@@ -130,11 +125,9 @@ org.apache.commons.io.IOUtils.write(
 )
 ```
 
+# Maven
 
-
-## Maven
-
-### Déployer le code source sur un repo maven
+## Déployer le code source sur un repo maven
 
 Cela peut se faire en utilisant l'option [`attach`](https://maven.apache.org/plugins/maven-source-plugin/jar-mojo.html#attach):
 
@@ -156,17 +149,17 @@ Cela peut se faire en utilisant l'option [`attach`](https://maven.apache.org/plu
       </plugin>
 ```      
 
-### Utilisation de Saxon et Maven pour transformer du XML en XSLT
+## Utilisation de Saxon et Maven pour transformer du XML en XSLT
 
-Voir project exemple: 
+Voir projet exemple: https://github.com/glhez/docs/tree/master/examples/xml-maven-plugin/
 
-- [pom.xml](../examples/xml-maven-plugin/pom.xml)
-- [stylesheet.xsl](../examples/xml-maven-plugin/src/main/xslt/stylesheet.xsl)
-- [data1.xml](../examples/xml-maven-plugin/src/main/xml/data1.xml)
+- [pom.xml](https://github.com/glhez/docs/tree/master/examples/xml-maven-plugin/pom.xml)
+- [stylesheet.xsl](https://github.com/glhez/docs/tree/master/examples/xml-maven-plugin/src/main/xslt/stylesheet.xsl)
+- [data1.xml](https://github.com/glhez/docs/tree/master/examples/xml-maven-plugin/src/main/xml/data1.xml)
 
-## API
+# API
 
-### ProcessBuilder
+## ProcessBuilder
 
 La classe `ProcessBuilder` ne fait pas ce qu'on pense (en tout cas sous Windows) :
 
@@ -179,7 +172,7 @@ On pourrait penser qu'en interne, Java utiliserait [fork][1] + [execv][2], mais 
 En  premier lieu, Java va transformer ça sous forme de chaîne (dans l'exemple A B) en échappant éventuellement
 les chaînes pour
 
-1. Gérer les executables dont le chemin contient des espaces (`C:\Program Files`)
+1. Gérer les exécutables dont le chemin contient des espaces (`C:\Program Files`)
 2. Gérer les petites subtilités pour qu'un argument reste un argument.
 
 Si on passe du JSON en paramètre - l'idée peut paraître saugrenue - alors, on peut avoir ceci:
@@ -241,8 +234,15 @@ intérêt d'utiliser des tableaux ou des listes d'arguments dans les API).
 - Echapper à nouveau les chaînes pour un résultat discutable
 - Utiliser un fichier à la place du JSON
 
-## Trouver la version Java d'un JAR
+# Trouver la version Java d'un JAR
 
+## Avec Java
+
+Voir cet outils: https://github.com/glhez/tools/tree/master/java11/jtools-jar
+
+Il permet d'extraire ces informations et bien plus encore (comme Denver !).
+
+## Sans Java
 Ce  script, à modifier, permet de vérifier les versions des classes Java présentes dans les JARs présents dans
 un  dépôt  local  maven  (par  défaut  `$HOME/.m2/repository`  ou  `%USERPROFILE%\.m2\repository`) : il va les
 décompresser dans le dossier où se situe le script:
@@ -266,7 +266,7 @@ décompresser dans le dossier où se situe le script:
       done
     done
 
-## Migration Java 10
+# Migration Java 10/11
 
 *Problèmes rencontrés:*
 
@@ -274,7 +274,7 @@ décompresser dans le dossier où se situe le script:
 - Java 10 ajoute une surcouche de validation de l'accès aux ressources d'un module qui peut poser problèmes. 
 - Mockito ne peut pas voir les classes package protected ou dont les packages ne sont pas exportés, malgré un _open package to module_.
 
-### Java 10 ajoute une surcouche de validation de l'accès aux ressources d'un module qui peut poser problèmes.
+## Java 10 ajoute une surcouche de validation de l'accès aux ressources d'un module qui peut poser problèmes.
 
 Voir la documentation de `Module::getResourceAsStream` référencée par `Class::getResourceAsStream`:
 
@@ -284,7 +284,7 @@ Voir la documentation de `Module::getResourceAsStream` référencée par `Class:
 > caller's module.** If the resource is not in a package in the module
 > then the resource is not encapsulated.
 
-### Mockito ne peut pas voir les classes package protected ou dont les packages ne sont pas exportés, malgré un _open package to module_.
+## Mockito ne peut pas voir les classes package protected ou dont les packages ne sont pas exportés, malgré un _open package to module_.
 
 Le  problème  vient  du fait que Maven/Eclipse ne considèrent pas les modules pour lancer les tests : ils sont
 lancés  dans le module _sans nom_. Il est donc impossible de configurer via un `module-info.java` de test (par
@@ -307,8 +307,7 @@ d'autre part, c'est fastidieux (à faire pour chaque module, chaque package, ...
         </configuration>      
       </plugin>
       
-Il est aussi possible de faire ça au niveau du module-info.java, ce qui est une mauvaise idée puisque cela pollue le fichier
-utilisé par le jar :
+Il est aussi possible de faire ça au niveau du `module-info.java`, ce qui est une mauvaise idée puisque cela donne des possibilités qu'on ne devrait pas avoir en dehors des tests :
 
     opens somepackage; // to org.mockito;
 
