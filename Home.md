@@ -1,4 +1,4 @@
-# Général <span id="gldocs-general"></span>
+# <span id="gldocs-general">Général</span>
 
 **Vie privée**
 
@@ -68,7 +68,7 @@
 
 - [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
 
-# Développement Web <span id="gldocs-webdev"></span>
+# <span id="gldocs-webdev">Développement Web</span>
 
 **Outils**
 
@@ -127,7 +127,7 @@
   - [absolute_redirect](http://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)
 
 
-# Développement Java / Scala / C++ (etc) <span id="gldocs-webndev"></span>
+# <span id="gldocs-webndev">Développement Java / Scala / C++ (etc)</span>
 
 **Maven (principalement des plugins)**
 
@@ -223,7 +223,7 @@
 
 Voir également: [Java](java.md), [SQL](sql.md).
 
-# Bash and Shell programming <span id="gldocs-bash"></span>
+# <span id="gldocs-bash">Bash and Shell programming</span>
 
 **Bash**
 
@@ -246,7 +246,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 
 - [Sed - An Introduction and tutorial](http://www.grymoire.com/Unix/Sed.html#uh-nl)
 
-# Linux <span id="gldocs-linux"></span>
+# <span id="gldocs-linux">Linux</span>
 
 **General**
 
@@ -292,7 +292,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 
 Voir également : [Linux](Linux).
 
-# Windows <span id="gldocs-windows"></span>
+# <span id="gldocs-windows">Windows</span>
 
 **Documentations**
 
@@ -305,7 +305,7 @@ Voir également : [Linux](Linux).
 
 Voir également : [Windows](Windows).
 
-# SSH et Putty <span id="gldocs-sshputty"></span>
+# <span id="gldocs-sshputty">SSH et Putty</span>
 
 **Documentations**
 - [SSH et Putty](SSH et Putty)
@@ -326,10 +326,11 @@ Voir également : [Windows](Windows).
 - [Tortoise Git asking password](https://stackoverflow.com/questions/8846972/tortoisegit-asking-password)
 - [A complete idiot’s guide to git-svn-migrate ](http://john.albin.net/git/git-svn-migrate)
 - [gitweb + apache + gentoo](http://www.philsergi.com/2008/04/gitweb-apache-gentoo.html)
+- [From a shell script, how can I filter out files matching .gitignore?](https://stackoverflow.com/questions/50911411/from-a-shell-script-how-can-i-filter-out-files-matching-gitignore/50912686?noredirect=1#comment95526498_50912686) (et la commande `git check-ignore` qui affiche tous les fichiers matchant une règle d'un fichier `.gitignore`, mais qui n'indique pas si le fichier sera ignoré !).
 
 Voir également : [Git](git.md).
 
-# Hardware / PC <span id="gldocs-hardware"></span>
+# <span id="gldocs-hardware">Hardware / PC</span>
 
 **Monter un PC**
 
@@ -337,7 +338,7 @@ Voir également : [Git](git.md).
 - [PC Custom Builder - Compatible Computer Hardware](http://www.pc-specs.com/pc-custom-builder)
 - [eXtreme Power Supply Calculator](http://outervision.com/power-supply-calculator)
 
-# Jeux et algorithmes <span id="gldocs-games"></span>
+# <span id="gldocs-games">Jeux et algorithmes</span>
 
 - [Map representations (From Amit’s Thoughts on Pathfinding)](http://theory.stanford.edu/%7Eamitp/GameProgramming/MapRepresentations.html)
 - [A Comparison of High-Level Approaches for Speeding Up Pathfinding](https://aaai.org/ocs/index.php/AIIDE/AIIDE10/paper/view/2139/2547)
