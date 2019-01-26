@@ -1,6 +1,4 @@
-# Weblogic 12.1.1
-
-## Avertissement
+# Avertissement
 
 La plupart de ces documentations ne sont plus à jour ou il existe un meilleur moyen de faire, 
 ou il existe une meilleure version de Weblogic (ou un patch de la 12.1.1). 
@@ -8,7 +6,7 @@ ou il existe une meilleure version de Weblogic (ou un patch de la 12.1.1).
 Seul le point _Injection et trucs à savoir_ peut encore s'appliquer pour sa méthode de résolution (point d'arrêt 
 sur exception).
 
-## Injection et trucs à savoir
+# Injection et trucs à savoir
 
 Imaginons plusieurs EJB :
 
@@ -64,12 +62,11 @@ Ce classique de la programmation (comme le `table or view not found` sans préci
 que cela : pour trouver le problème, il vous faudra mettre un _exception breakpoint_ en mode debug sur la classe
  `javax.ejb.EJBException` et toutes ses filles, puis lire les messages qu'il y a dedans.
  
-Vous y trouverez alors un truc du genre _could not inject a resource of type [javax.sql.DataSource]_. Et vous saurez que
-la datasource utilisée n'est soit pas déployée sur l'instance du serveur, soit le nom JNDI n'est pas bon.
+Vous y trouverez alors un truc du genre _could not inject a resource of type [javax.sql.DataSource]_. Et vous saurez que la datasource utilisée n'est soit pas déployée sur l'instance du serveur, soit le nom JNDI n'est pas bon.
 
 Et vous aurez probablement perdu votre temps, mais ça, c'est une autre histoire.   
 
-## JodaTime, à la bonne version
+# JodaTime, à la bonne version
 
 JodaTime est embarqué par défaut par Weblogic, avec une version (1.2.1.1) probablement renommée par Weblogic.
 
@@ -81,28 +78,25 @@ La conséquence (classique) est qu'il faut dans chaque EAR mettre la ligne suiva
 </prefer-application-packages>
 ```
 
-Si jamais JodaTime n'est pas embarqué (par exemple, en provided dans maven) mais que la ligne ajoutée ci-dessous persiste 
-dans le fichier XML embarqué dans l'EAR, alors le classloader de Weblogic provoquera une exception (probablement un 
-`ClassNotFoundException` ou une autre insulte du même acabit).
+Si jamais JodaTime n'est pas embarqué (par exemple, en provided dans maven) mais que la ligne ajoutée ci-dessous persiste dans le fichier XML embarqué dans l'EAR, alors le classloader de Weblogic provoquera une exception (probablement un `ClassNotFoundException` ou une autre insulte du même acabit).
 
 En supposant le fonctionnement suivant pour charger la classe `org.joda.time.ReadableDateTime` :
 
-`WeblogicMainClassLoader` (appelons comme ça le classloader qui tentera en premier de charger `ReadableDateTime`) va dans
-un premier temps vérifier si la classe vérifie l'un des filtres, puis :
+`WeblogicMainClassLoader` (appelons comme ça le classloader qui tentera en premier de charger `ReadableDateTime`) va dans un premier temps vérifier si la classe vérifie l'un des filtres, puis :
 
 - Si le filtre matche, appeler le classloader `MonEARClassLoader` qui ne trouvera rien car la librairie n'est pas là (bien entendu !).
 - Sinon, il passera par mettons `WeblogicDelegatingClassLoader` qui cherchera la classe, et s'il ne la trouve pas, utilisera `MonEARClassLoader`.
 
 Là où c'est merveilleux, c'est quand vous mélangez cela avec des méthodes EJB asynchrones
  ([`@Asynchronous`](http://docs.oracle.com/javaee/6/api/javax/ejb/Asynchronous.html)) : inutile de chercher des logs, 
- y en aura aucun. Il ne semble pas que les thread executant les traîtements asynchrones logguent quoique ce soit.
+ y en aura aucun. Il ne semble pas que les thread exécutant les traitements asynchrones loguent quoique ce soit.
 
 Et si vous pensiez utiliser une version plus récente de l'API JodaTime, alors vous pourriez tomber sur des
 [`NoSuchMethodException`](http://docs.oracle.com/javase/7/docs/api/java/lang/NoSuchMethodException.html) par ci 
 par là. Une solution "simple" consiste à passer à JodaTime 1.2.1.1 et, si le jar
  n'est pas disponible sur le dépôt central de maven, l'ajouter sur un nexus ou le copier en local. 
 
-## ça ne logguera pas comme ça
+# ça ne logguera pas comme ça
 
 1. Vous utilisez SLF4J ?
 2. Vous utilisez Weblogic 12 ?
@@ -131,6 +125,7 @@ Ce qui est possible avec la JVM via l'option `-Xbootclasspath/p:` qui prend un c
 un jar à être chargé en premier.
 
 
-## Installer (ou mettre à jour) un domaine via le GUI
+# Installer (ou mettre à jour) un domaine via le GUI
 
 Dans le dossier `%MW_HOME%\oracle_common\common\bin`, lancer config.cmd après avoir défini `JAVA_HOME`.
+
