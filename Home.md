@@ -69,6 +69,11 @@
 
 - [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
 
+
+# Sécurité 
+
+- [XXE that can Bypass WAF Protection](https://lab.wallarm.com/xxe-that-can-bypass-waf-protection-98f679452ce0)
+
 # Développement Web
 <span id="gldocs-webdev"></span>
 
