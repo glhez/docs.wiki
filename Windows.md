@@ -10,4 +10,27 @@ Description des options (copiée depuis `icacls /?`)
 - `/T` indique que cette opération est effectuée sur tous les fichiers/répertoires correspondants qui se trouvent sous les répertoires spécifiés dans le nom.
 - `/C` indique que cette opération se poursuivra sur toutes les erreurs de fichiers. Les messages d’erreurs continueront à s’afficher.
 
+# Activer le compte administrateur local (et redevenir simple utilisateur par la même occasion)
+
+Sous Windows 10:
+
+- Ouvrir une invite de commande en mode administrateur
+- Taper `net user Administrateur` : le compte doit être inactif par défaut.
+- Pour activer le compte, il faut taper `net user Administrateur /active:yes` pour activer le compte administrateur (ou à l'inverse, `/active:no` pour désactiver).
+- Il faut ensuite lui définir un mot de passe (il n'y en a pas par défaut): `net user Administrateur *`
+- Une fois ce compte autorisé, vous pouvez vous connecter avec et passer votre utilisateur classique comme simple utilisateur (un peu comme sous Linux).
+
+# Désactiver l'estompage de l'UAC
+
+Il faut rechercher les paramètres de contrôle de compte d'utilisateur (UAC) : la valeur par défaut est _M'avertir uniquement quand des applications tentent d'apporter des modifications à mon ordinateur_ (sur l'échelle, c'est le niveau juste avant le plus haut).
+
+Il faut passer l'option au niveau inférieur (niveau juste après le plus bas). 
+
+**Note :** si ce n'est pas recommandé par Microsoft, cela permet toutefois de continuer de faire autre chose, certains programmes étant parfois pernicieux à demander des permissions au moment où ils ne devraient pas.
+
+
+
+
+
+
 
