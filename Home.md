@@ -64,7 +64,7 @@
 - [You Only Need to Wipe a Disk Once to Securely Erase It](https://www.howtogeek.com/115573/htg-explains-why-you-only-have-to-wipe-a-disk-once-to-erase-it/)
 - [Devtube](https://dev.tube/): Youtube pour les devs.
 - [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)  
-
+- [](https://write.lain.haus/thufie/dont-trust-cloudflare
 **Jeux video**
 
 - [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
@@ -73,6 +73,9 @@
 # Sécurité 
 
 - [XXE that can Bypass WAF Protection](https://lab.wallarm.com/xxe-that-can-bypass-waf-protection-98f679452ce0)
+- [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
+
+
 
 # Développement Web
 <span id="gldocs-webdev"></span>
@@ -114,6 +117,7 @@
 - Général
   - [Mozilla Developer Central](https://developer.mozilla.org/fr/)
   - [How to defend your website with ZIP bombs](https://blog.haschek.at/post/f2fda)
+  - [The book of secret knowledge](https://github.com/trimstray/the-book-of-secret-knowledge#cli-tools-toc)
 - Autour du XML
   - [XSL Transformations (XSLT) Version 3.0](https://www.w3.org/TR/xslt30)
   - [XPath and XQuery Functions and Operators 3.1](http://www.w3.org/TR/xpath-functions-31/)
@@ -241,6 +245,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Debugging in Bash](http://www.tldp.org/LDP/abs/html/debugging.html)
 - [Filenames in Shell](http://www.dwheeler.com/essays/filenames-in-shell.html) 
 - [How can I use array variables?](http://mywiki.wooledge.org/BashFAQ/005)
+- [Pure Bash Bible](https://github.com/dylanaraps/pure-bash-bible)
 
 **Sécurité**
 
@@ -265,6 +270,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Repasser en mode root only](http://www.tecmint.com/how-to-hack-your-own-linux-system/)  (typiquement en cas de mot de passe oublié)
 - [Scrollbar sous Ubuntu / Gnome](http://askubuntu.com/questions/34214/how-do-i-disable-overlay-scrollbars)
 - [Ubuntu Swappiness](http://korben.info/disque-dur-rame-ubuntu-swappiness.html) (gérer le passage en SWAP sur Ubuntu et probablement d'autres distributions Linux).
+- [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server)
 
 **Outils**
 
