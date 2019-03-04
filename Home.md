@@ -34,6 +34,7 @@
   - [Editorconfig](https://editorconfig.org/): permet de configurer certains aspects des éditeurs avec une configuration par défaut (sur les tabulations, fin de ligne, etc).
   - [Firefox Send](https://send.firefox.com/): envoi de fichier de façon confidentielle et chiffrée
   - [The Front-End Checklist](https://frontendchecklist.io/)
+  - [HxD - Freeware Hex Editor and Disk Editor](https://mh-nexus.de/en/hxd/)
 - Editeurs / Markdown :
   - [Markable.in](http://markable.in/editor) : éditeur Markdown online.
   - [CuteMarkEd](https://github.com/cloose/CuteMarkEd) : editeur Markdown offline
@@ -73,9 +74,9 @@
 # Sécurité 
 
 - [XXE that can Bypass WAF Protection](https://lab.wallarm.com/xxe-that-can-bypass-waf-protection-98f679452ce0)
+- [Awesome WAF](https://github.com/0xInfection/Awesome-WAF#how-wafs-work)
 - [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
-
-
+- [Password Managers: Under the Hood of Secrets Management](https://www.securityevaluators.com/casestudies/password-manager-hacking/)
 
 # Développement Web
 <span id="gldocs-webdev"></span>
@@ -88,10 +89,12 @@
   - [Table de caractères Unicode®](http://unicode-table.com/fr/)
   - [JSON Editor Online](http://jsoneditoronline.org/) et `python -mjson.tool` pour formatter une entrée JSON sur la sortie standard.
   - [Icomoon](https://icomoon.io/)
+  - [Iconsvg](https://iconsvg.xyz/)
   - [Générateur d'image](https://dummyimage.com/) - utile pour des tests CSS.
   - [Base de données de maquette de site web (uidb.io)](https://uidb.io/)
   - [Adminer](https://www.adminer.org/#download): un script PHP pour gérer une base mySQL depuis une interface Web.
   - [SQLPad](https://github.com/rickbergfalk/sqlpad): outils pour gérer différentes bases et basé sur NodeJS.
+  - [ServerHunter](https://www.serverhunter.com/?search=5B1-7B9-729)
 - CSS
   - [Transformation CSS3](http://westciv.com/tools/3Dtransforms/index.html)	
   - [Générateur de CSS 3.1 Gradient](http://www.css3factory.com/linear-gradients/), [Un autre](http://www.colorzilla.com/gradient-editor)
@@ -137,6 +140,10 @@
   - [What is the Apache Scoreboard?(http://g33kinfo.com/info/archives/6641)
   - [absolute_redirect](http://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)
 
+# User Interface / Experience
+
+- [Redesigning Github repository page](https://tonsky.me/blog/github-redesign/)
+- [PageDraw](https://github.com/Pagedraw/pagedraw)
 
 # Développement Java / Scala / C++ (etc)
 <span id="gldocs-webndev"></span>
@@ -211,6 +218,9 @@
 **C++**
 
 - [C++.com](http://www.cplusplus.com/)
+- [x64dbg](https://github.com/x64dbg/x64dbg/releases): An open-source x64/x32 debugger for windows
+
+
 
 **SQL**
 
