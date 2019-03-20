@@ -48,6 +48,8 @@
   - [Colorize Photos](http://demos.algorithmia.com/colorize-photos/) : colorisation de photos/images en noir et blanc.
   - [Photopea](https://www.photopea.com/): photoshop like en ligne.
   - [Open Broadcaster Software](https://obsproject.com/)
+  - [Pinetools](https://pinetools.com/)
+  - [ffsend](https://github.com/timvisee/ffsend): send file using Firefox Send and command line.
 - Nécessitant un serveur Web :
   - [MediaGoblin – Hébergez votre propre clone de Youtube](http://korben.info/youtube-clone.html)
   - [Lychee](https://github.com/electerious/Lychee)
@@ -65,7 +67,10 @@
 - [You Only Need to Wipe a Disk Once to Securely Erase It](https://www.howtogeek.com/115573/htg-explains-why-you-only-have-to-wipe-a-disk-once-to-erase-it/)
 - [Devtube](https://dev.tube/): Youtube pour les devs.
 - [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)  
-- [](https://write.lain.haus/thufie/dont-trust-cloudflare
+- [Don't trust Cloudflare](https://write.lain.haus/thufie/dont-trust-cloudflare)
+- [Awesomes Uses](https://github.com/wesbos/awesome-uses)
+- [FiraCode development font](https://github.com/tonsky/FiraCode)
+
 **Jeux video**
 
 - [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
@@ -294,6 +299,8 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - `rlwrap` : commande Linux wrappant n'importe quel programme (ex: `rlwrap jjs`) pour pouvoir utiliser un historique de commande (via flèche haut/bas) et même faire du _reverse search_ (Ctrl R).
 - [`lnav`](https://github.com/tstack/lnav) : formatte les logs (ex: syslog, apache, ...) de manière avancée et colorisée.
 - [LAZY script](https://github.com/arismelachroinos/lscript): _a script for Kali Linux that automates many procedures about wifi penetration and hacking_.
+- [tmux](https://blog.wescale.fr/2019/03/14/tmux-diviser-pour-mieux-regner/)
+
 
 **Gentoo**
 
