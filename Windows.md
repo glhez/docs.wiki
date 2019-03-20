@@ -28,7 +28,12 @@ Il faut passer l'option au niveau inférieur (niveau juste après le plus bas).
 
 **Note :** si ce n'est pas recommandé par Microsoft, cela permet toutefois de continuer de faire autre chose, certains programmes étant parfois pernicieux à demander des permissions au moment où ils ne devraient pas.
 
+# Extraire le menu Démarrer de Windows 10
 
+- [Export-StartLayout](https://docs.microsoft.com/en-us/powershell/module/startlayout/export-startlayout?view=win10-ps)
+- [Import-StartLayout](https://docs.microsoft.com/en-us/powershell/module/startlayout/import-startlayout?view=win10-ps)
+
+Si le fichier XML est facile à éditer, l'import ne fonctionne que par profil par défaut et n'est donc pas utilisable pour corriger les déficiences de l'outil telle que l'impossibilité d'épingler deux fois la même application mais avec des paramètres différents (version à la date d'écriture : 10.0.17763.379)
 
 
 
