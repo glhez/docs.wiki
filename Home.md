@@ -59,7 +59,9 @@
   - [Phabricator](https://www.phacility.com/)
   - [Sandstorm](https://sandstorm.io/)
   - [Borg Backup](https://borgbackup.readthedocs.io/en/stable/#)
+  - [Radicle](http://www.radicle.xyz/): A peer-to-peer stack for code collaboration (un mélange de GIT et de gestion d'issue).
 - [ColorHunt](http://www.colorhunt.co)
+
 
 **Divers**
 
