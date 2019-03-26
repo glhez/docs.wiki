@@ -219,6 +219,7 @@
   - [JVM Anatomy Park #22: Safepoint Polls](https://shipilev.net/jvm-anatomy-park/22-safepoint-polls/)
     - [Empty methods noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54001417/empty-methods-noticeably-slower-in-java-11-than-java-8)
     - [Consuming stack traces noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54008778/consuming-stack-traces-noticeably-slower-in-java-11-than-java-8)
+  - [Code Review Checklist: Java Concurrency](https://github.com/code-review-checklists/java-concurrency)
 - Présentations
   - [JDK 9: the performance bits or why you would really want to upgrade to Java 9 by Dmitry Vyazelenko](https://www.youtube.com/watch?v=s31xjuWcD54&list=PL8mwveq-6sKZdfKEji7rpLkKZbbcMSCjr&index=7) (Voxxed Days Zurich 2018)
 
