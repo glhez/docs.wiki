@@ -1,7 +1,7 @@
 # Général
 <span id="gldocs-general"></span>
 
-**Vie privée**
+## Vie privée
 
 - [Fake Name Generator](http://www.fakenamegenerator.com/gen-random-fr-fr.php)
 - [OpenNIC](https://www.opennicproject.org/)
@@ -9,21 +9,19 @@
 - [Windows Privacy Tweaker](https://www.phrozen.io/freeware/windows-privacy-tweaker/) et [Microsoft](https://sebsauvage.net/wiki/doku.php?id=microsoft)
 - [Firefox Monitor](https://monitor.firefox.com/)
 
-**VirtualBox**
+## VirtualBox
 
 - [Lister les disques physiques](https://stackoverflow.com/questions/327718/how-to-list-physical-disks)
 - [Donner accès aux disques physiques](http://www.sysprobs.com/access-physical-disk-virtualbox-desktop-virtualization-software)
 - [Advanced Topics (doc VirtualBox)](https://www.virtualbox.org/manual/ch09.html#idp13645936)
 
-**Blogs**
+## Blogs
 
 - [Troy Hunt](https://www.troyhunt.com)
   - [Going dark: online privacy and anonymity for normal people](https://www.troyhunt.com/going-dark-online-privacy-and-anonymity-for-normal-people/)
   - [OWASP Top 10 for .NET developers part 9: Insufficient Transport Layer Protection](https://www.troyhunt.com/owasp-top-10-for-net-developers-part-9/)
-- Java
-  - [Antrix](http://antrix.net/posts/) 
 
-**Outils**
+## Outils
 
 - Divers :
   - [Duratio](http://durat.io) : calculator for time expressions
@@ -33,14 +31,13 @@
   - [Keybase](https://keybase.io/)
   - [Editorconfig](https://editorconfig.org/): permet de configurer certains aspects des éditeurs avec une configuration par défaut (sur les tabulations, fin de ligne, etc).
   - [Firefox Send](https://send.firefox.com/): envoi de fichier de façon confidentielle et chiffrée
-  - [The Front-End Checklist](https://frontendchecklist.io/)
   - [HxD - Freeware Hex Editor and Disk Editor](https://mh-nexus.de/en/hxd/)
 - Editeurs / Markdown :
   - [Markable.in](http://markable.in/editor) : éditeur Markdown online.
   - [CuteMarkEd](https://github.com/cloose/CuteMarkEd) : editeur Markdown offline
 - Documentations :
   - [Devdocs](http://devdocs.io/) : documentations en vrac
-- Traitement photo / vidéo 
+- Traitement photo / vidéo
   - [ImageMagick v6 Examples - Image Comparing](https://www.imagemagick.org/Usage/compare/#compare)
   - [Exiftool manpage](https://sno.phy.queensu.ca/~phil/exiftool/exiftool_pod.html)
   - [Shotcut](https://www.shotcut.org/blog/)
@@ -62,33 +59,45 @@
   - [Radicle](http://www.radicle.xyz/): A peer-to-peer stack for code collaboration (un mélange de GIT et de gestion d'issue).
 - [ColorHunt](http://www.colorhunt.co)
 
-
-**Divers**
+## Divers
 
 - [Type de prises électriques](http://www.worldstandards.eu/electricity/plugs-and-sockets/)
 - [You Only Need to Wipe a Disk Once to Securely Erase It](https://www.howtogeek.com/115573/htg-explains-why-you-only-have-to-wipe-a-disk-once-to-erase-it/)
 - [Devtube](https://dev.tube/): Youtube pour les devs.
-- [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)  
-- [Don't trust Cloudflare](https://write.lain.haus/thufie/dont-trust-cloudflare)
+- [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)
 - [Awesomes Uses](https://github.com/wesbos/awesome-uses)
 - [FiraCode development font](https://github.com/tonsky/FiraCode)
 
-**Jeux video**
-
-- [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
-
-
-# Sécurité 
+# Sécurité
 
 - [XXE that can Bypass WAF Protection](https://lab.wallarm.com/xxe-that-can-bypass-waf-protection-98f679452ce0)
 - [Awesome WAF](https://github.com/0xInfection/Awesome-WAF#how-wafs-work)
 - [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
 - [Password Managers: Under the Hood of Secrets Management](https://www.securityevaluators.com/casestudies/password-manager-hacking/)
+- [DNS Hijacking Abuses Trust In Core Internet Service](https://blog.talosintelligence.com/2019/04/seaturtle.html)
+
+## CloudFlare
+
+- [CloudFlair: Bypassing Cloudflare using Internet-wide scan data](https://blog.christophetd.fr/bypassing-cloudflare-using-internet-wide-scan-data/)
+- [Don't trust Cloudflare](https://write.lain.haus/thufie/dont-trust-cloudflare)
+- [Cloudfare Scrape: A Python module to bypass Cloudflare's anti-bot page](https://github.com/Anorov/cloudflare-scrape)
+
+## VPN
+
+- [VPN - a Very Precarious Narrative](https://schub.io/blog/2019/04/08/very-precarious-narrative.html)
+
+# User Interface / Experience
+
+- [Redesigning Github repository page](https://tonsky.me/blog/github-redesign/)
+- [PageDraw](https://github.com/Pagedraw/pagedraw)
+- [Calculating Color Contrast](https://24ways.org/2010/calculating-color-contrast)
+- [Checkpoint 2.2 - Ensure that foreground and background color combinations provide sufficient contrast when viewed by someone having color deficits or when viewed on a black and white screen](https://www.w3.org/TR/AERT/#color-contrast) (from *Techniques For Accessibility Evaluation And Repair Tools*)
+- [How to simplify your design](https://uxplanet.org/how-to-simplify-your-design-69d97fde11b9)
 
 # Développement Web
 <span id="gldocs-webdev"></span>
 
-**Outils**
+## Outils
 
 - Général
   - [Color Scheme Generator](http://paletton.com/)
@@ -102,27 +111,28 @@
   - [Adminer](https://www.adminer.org/#download): un script PHP pour gérer une base mySQL depuis une interface Web.
   - [SQLPad](https://github.com/rickbergfalk/sqlpad): outils pour gérer différentes bases et basé sur NodeJS.
   - [ServerHunter](https://www.serverhunter.com/?search=5B1-7B9-729)
+  - [The Front-End Checklist](https://frontendchecklist.io/)
 - CSS
-  - [Transformation CSS3](http://westciv.com/tools/3Dtransforms/index.html)	
+  - [Transformation CSS3](http://westciv.com/tools/3Dtransforms/index.html)
   - [Générateur de CSS 3.1 Gradient](http://www.css3factory.com/linear-gradients/), [Un autre](http://www.colorzilla.com/gradient-editor)
 - Javascript
-  - [JSFiddle](http://jsfiddle.net/) : outil pour tester les Javascripts.	
+  - [JSFiddle](http://jsfiddle.net/) : outil pour tester les Javascripts.
   - [Ace.js](http://ace.c9.io/) (éditeur en Javascript).
-  - [TogetherJS](https://togetherjs.com/docs/) : API "participative" JS  
+  - [TogetherJS](https://togetherjs.com/docs/) : API "participative" JS
   - [JSAWK](https://github.com/micha/jsawk)
   - [Javascript Garden](https://bonsaiden.github.io/JavaScript-Garden)
 
-**CMS**
+## CMS
 
 - [Getgrav](https://getgrav.org/)
-  
-**Q/A**
+
+## Q/A
 
 - [Filtre "niveau de gris"](https://stackoverflow.com/questions/609273/convert-an-image-to-grayscale-in-html-css)
 - [Right-pad values with XSLT](https://pragmaticintegrator.wordpress.com/2014/10/19/right-pad-values-with-xslt/)
 - [Fonctions spécifiques LESS](http://lesscss.org/functions/#color-operations-mix)
 
-**Documentations**
+## Documentations
 
 - Général
   - [Mozilla Developer Central](https://developer.mozilla.org/fr/)
@@ -147,15 +157,12 @@
   - [What is the Apache Scoreboard?(http://g33kinfo.com/info/archives/6641)
   - [absolute_redirect](http://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)
 
-# User Interface / Experience
 
-- [Redesigning Github repository page](https://tonsky.me/blog/github-redesign/)
-- [PageDraw](https://github.com/Pagedraw/pagedraw)
 
 # Développement Java / Scala / C++ (etc)
 <span id="gldocs-webndev"></span>
 
-**Maven (principalement des plugins)**
+## Maven
 
 - [Expression Maven Plugin](https://github.com/jdcasey/expression-maven-plugin)
 - [Trema Maven Plugin](https://netceteragroup.github.io/trema-maven/) : pour l'internationalisation d'applications.
@@ -163,8 +170,9 @@
 - [Maven Repository Provisioner](https://github.com/simpligility/maven-repository-tools/tree/master/maven-repository-provisioner) : permet d'extraire les dépendances nécessaires dans un dossier à part ou sur un Nexus.
 - [Artifactory REST API](https://www.jfrog.com/confluence/display/RTF/Artifactory+REST+API#ArtifactoryRESTAPI-DistributeArtifact)
 - [properties-maven-plugin](http://www.mojohaus.org/properties-maven-plugin/plugin-info.html)
+- [Comparison of two versions of a jar archive](https://github.com/siom79/japicmp)
 
-**Java**
+## Java
 
 - Outils
   - [Map Struct](http://mapstruct.org/) + [plugin Eclipse](https://marketplace.eclipse.org/content/mapstruct-eclipse-plugin): permet de mapper des données plus facilement.
@@ -201,7 +209,7 @@
   - [Eclipse IDE Plug-in Development: Plug-ins, Features, Update Sites and IDE Extensions](http://www.vogella.com/tutorials/EclipsePlugin/article.html)
   - [Eclipse Articles, Tutorials, Demos, Books, and More](https://wiki.eclipse.org/Eclipse_Articles,_Tutorials,_Demos,_Books,_and_More)
   - [Interfacing to Eclipse STD view](https://www.slideshare.net/nonty/l0043-interfacing-to-eclipse-standard-views)
-- Divers / Documentations 
+- Divers / Documentations
   - [CompileCommand JVM option](https://jpbempel.blogspot.fr/2016/03/compilecommand-jvm-option.html)
   - [File Attributes in Java NIO.2](http://jakubstas.com/file-attributes-nio-2/)
   - [Lazy Initialization in Java](http://antrix.net/posts/2012/java-lazy-initialization/)
@@ -220,26 +228,27 @@
     - [Empty methods noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54001417/empty-methods-noticeably-slower-in-java-11-than-java-8)
     - [Consuming stack traces noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54008778/consuming-stack-traces-noticeably-slower-in-java-11-than-java-8)
   - [Code Review Checklist: Java Concurrency](https://github.com/code-review-checklists/java-concurrency)
+  - [Antrix](http://antrix.net/posts/)
+  - [Java and Command Line Injections in Windows](https://codewhitesec.blogspot.com/2016/02/java-and-command-line-injections-in-windows.html)
+  - [Creating a Java Compiler Plugin](https://www.baeldung.com/java-build-compiler-plugin)
 - Présentations
   - [JDK 9: the performance bits or why you would really want to upgrade to Java 9 by Dmitry Vyazelenko](https://www.youtube.com/watch?v=s31xjuWcD54&list=PL8mwveq-6sKZdfKEji7rpLkKZbbcMSCjr&index=7) (Voxxed Days Zurich 2018)
 
-**C++**
+## C++
 
 - [C++.com](http://www.cplusplus.com/)
 - [x64dbg](https://github.com/x64dbg/x64dbg/releases): An open-source x64/x32 debugger for windows
 
-
-
-**SQL**
+## SQL
 
 - [Comparaison de différentes implémentations de SGBD](http://troels.arvin.dk/db/rdbms/)
 
-**Outils**
+## Outils
 
 - [Compilateur en ligne C++](http://cpp.sh/)
 - [Compilateur ET debuggeur en line C/C++](https://www.onlinegdb.com/online_c_compiler)
 
-**Blogs / Wiki**
+## Blogs / Wiki
 
 - [Commitcode](http://www.codecommit.com/blog/)
     - [The Magic Behind Parser Combinators](http://www.codecommit.com/blog/scala/the-magic-behind-parser-combinators)
@@ -256,32 +265,32 @@ Voir également: [Java](java.md), [SQL](sql.md).
 # Bash and Shell programming
 <span id="gldocs-bash"></span>
 
-**Bash**
+## Bash
 
 - [Manipulating Strings](http://www.linuxtopia.org/online_books/advanced_bash_scripting_guide/string-manipulation.html)
 - [The Bash Hackers Wiki](http://wiki.bash-hackers.org/)
 - [Debugging in Bash](http://www.tldp.org/LDP/abs/html/debugging.html)
-- [Filenames in Shell](http://www.dwheeler.com/essays/filenames-in-shell.html) 
+- [Filenames in Shell](http://www.dwheeler.com/essays/filenames-in-shell.html)
 - [How can I use array variables?](http://mywiki.wooledge.org/BashFAQ/005)
 - [Pure Bash Bible](https://github.com/dylanaraps/pure-bash-bible)
 
-**Sécurité**
+## Sécurité
 
 - [Faille Bash](http://arstechnica.com/security/2014/09/bug-in-bash-shell-creates-big-security-hole-on-anything-with-nix-in-it/)
 
-**Shell**
+## Shell
 
 - [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code#Sequence_elements)
 - [ShellCheck](https://github.com/koalaman/shellcheck#quoting) : outil pour valider du script (ba)sh et corriger certaines erreurs.
 
-**Sed**
+## Sed
 
 - [Sed - An Introduction and tutorial](http://www.grymoire.com/Unix/Sed.html#uh-nl)
 
 # Linux
 <span id="gldocs-linux"></span>
 
-**General**
+## General
 
 - [Configuration du mail](https://wiki.debian.org/sSMTP)
 - [The Screen Is All Full of Weird Characters Instead of Letters](http://www.unixguide.net/linux/faq/06.14.shtml)
@@ -290,7 +299,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Ubuntu Swappiness](http://korben.info/disque-dur-rame-ubuntu-swappiness.html) (gérer le passage en SWAP sur Ubuntu et probablement d'autres distributions Linux).
 - [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server)
 
-**Outils**
+## Outils
 
 - [Générateur de CRON Jobs](http://www.csgnetwork.com/crongen.html)
 - [Un outil pour surveiller en temps réel les performances de votre machine Linux](http://korben.info/outil-surveiller-temps-reel-performances-de-machine-linux.html)
@@ -304,14 +313,13 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [LAZY script](https://github.com/arismelachroinos/lscript): _a script for Kali Linux that automates many procedures about wifi penetration and hacking_.
 - [tmux](https://blog.wescale.fr/2019/03/14/tmux-diviser-pour-mieux-regner/)
 
-
-**Gentoo**
+## Gentoo
 
 - [USE Flag Index](https://www.gentoo.org/support/use-flags/)
 - [FAQ](https://wiki.gentoo.org/wiki/FAQ#intkeyboard)
 - [USE flags explained: How Gentoo configures software](http://linuxreviews.org/gentoo/flagguide/index.html.en)
 
-**RAID**
+## RAID
 
 - [Replacing a failed disk in a mdadm RAID](http://www.tjansson.dk/2013/12/replacing-a-failed-disk-in-a-mdadm-raid/)
 - [Growing a mdadm RAID by replacing disks](http://www.tjansson.dk/2015/12/growing-a-mdadm-raid-by-replacing-disks/)
@@ -321,7 +329,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Why RAID 6 stops working in 2019](http://www.zdnet.com/article/why-raid-6-stops-working-in-2019/)
 - [Why RAID-5 Stops Working in 2009 – Not Necessarily](https://www.high-rely.com/blog/why-raid-5-stops-working-in-2009-not/)
 
-**Distributions**
+## Distributions
 
 - [DracOS Linux](https://dracos-linux.org/) : Lightweight and Powerful Penetration Testing OS
 - [Linux Kodachi](https://www.digi77.com/linux-kodachi/) : The Secure OS
@@ -331,12 +339,7 @@ Voir également : [Linux](Linux).
 # Windows
 <span id="gldocs-windows"></span>
 
-**Documentations**
-
 - [Windows 10 et vie privée : les options à ne pas oublier](http://www.nextinpact.com/news/95988-windows-10-et-vie-privee-options-a-ne-pas-oublier.htm)
-
-**Outils**
-
 - [Comment autoriser le lancement de certains logiciels avec les droits Admin sans avoir à donner son mot de passe Administrateur ?](http://korben.info/autoriser-lancement-de-certains-logiciels-droits-admin-a-donner-de-passe-administrateur.html)
 - [Blackbird](http://getblackbird.net/) _Windows privacy, security and performance_ (plus maitenu ?)
 
@@ -345,22 +348,23 @@ Voir également : [Windows](Windows).
 # SSH et Putty
 <span id="gldocs-sshputty"></span>
 
-**Documentations**
+## Documentations
 - [SSH et Putty](SSH%20et%20Putty)
 - [Activer l’authentification en 2 étapes pour votre serveur SSH](https://korben.info/activer-lauthentification-2-etapes-serveur-ssh.html)
 
-**Outils**
+## Outils
+
 - [SSH Keybox](http://sshkeybox.com/)
 - [Kitty](http://kitty.9bis.net/) (fork de putty)
 
 # GIT
 <span id="gldocs-git"></span>
 
-**Outils**
+## Outils
 
 - [An open source Git extension for versioning large files](https://git-lfs.github.com/?utm_source=github_site&utm_medium=billing_settings_link&utm_campaign=gitlfs)
 
-**Q / A**
+## Q / A
 
 - [Tortoise Git asking password](https://stackoverflow.com/questions/8846972/tortoisegit-asking-password)
 - [A complete idiot’s guide to git-svn-migrate ](http://john.albin.net/git/git-svn-migrate)
@@ -372,7 +376,7 @@ Voir également : [Git](GIT).
 # Hardware / PC
 <span id="gldocs-hardware"></span>
 
-**Monter un PC**
+## Monter un PC
 
 - [Userbenchmark](http://hdd.userbenchmark.com/)
 - [PC Custom Builder - Compatible Computer Hardware](http://www.pc-specs.com/pc-custom-builder)
@@ -381,8 +385,14 @@ Voir également : [Git](GIT).
 # Jeux et algorithmes
 <span id="gldocs-games"></span>
 
+## Algorithmes
+
 - [Map representations (From Amit’s Thoughts on Pathfinding)](http://theory.stanford.edu/%7Eamitp/GameProgramming/MapRepresentations.html)
 - [A Comparison of High-Level Approaches for Speeding Up Pathfinding](https://aaai.org/ocs/index.php/AIIDE/AIIDE10/paper/view/2139/2547)
 - [Fixing Pathfinding Once and For All](https://web.archive.org/web/20110723003329/http://www.ai-blog.net/archives/000152.html)
 
+## Emulations
+
+- [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
+- [recalboxOS (fr)](https://github.com/recalbox/recalbox-os/wiki/Home-%28FR%29)
 
