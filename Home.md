@@ -174,7 +174,7 @@
 
 ## Java
 
-- Outils
+### Outils
   - [Map Struct](http://mapstruct.org/) + [plugin Eclipse](https://marketplace.eclipse.org/content/mapstruct-eclipse-plugin): permet de mapper des données plus facilement.
   - [JMH - Java Microbenchmark Harness](http://openjdk.java.net/projects/code-tools/jmh/) : pour benchmarker en Java
     - [tutoriel et exemples](http://tutorials.jenkov.com/java-performance/jmh.html#your-first-jmh-benchmark)
@@ -184,11 +184,12 @@
   - [Java Concurrency Stress](https://wiki.openjdk.java.net/display/CodeTools/jcstress)
   - [Spring Initializr](http://start.spring.io/) : constructeur de squelette d'applications Spring.
   - [Chronon](http://chrononsystems.com) : _Chronon, a DVR for Java. Record your entire java program. Replay on any machine._
-- Framework
+
+### Framework
   - [Lanterna](https://github.com/mabe02/lanterna) : "IHM" en Curses.
   - [Assertj](https://joel-costigliola.github.io/assertj)
   - [Pegdown](https://github.com/sirthias/pegdown) : librairie Java pour formatter en HTML du markdown.
-  - [JavaFX: Getting Started with JavaFX](https://docs.oracle.com/javase/8/javafx/get-started-tutorial/title.htm)
+  - [FXGL](https://github.com/AlmasB/FXGL)
   - [jOOQ](https://www.jooq.org/)
   - [JUnit 5 Docker](https://github.com/FaustXVI/junit5-docker) et sa [présentation](https://www.youtube.com/watch?v=4RsJjE-K3iA) (vers 18:20)
   - [Dagger](https://google.github.io/dagger): injection de dépendance version Google.
@@ -196,9 +197,12 @@
   - [Awaitility](https://github.com/awaitility/awaitility): framework de test à condition asynchrones.
   - [Retrofit](http://square.github.io/retrofit/): transformer des API HTTP en Java.
   - [OkHTTP](https://square.github.io/okhttp/): client HTTP/HTTP2 en Java.
-- Android
+  - [jsoup: Java HTML Parser](https://jsoup.org/)
+
+### Android
   - [Flutter.io](https://flutter.io/)
-- Eclipse
+
+### Eclipse
   - [Productizing an Eclipse Offering](https://wiki.eclipse.org/The_Official_Eclipse_FAQs#Productizing_an_Eclipse_Offering)
   - [Command Core Expressions](https://wiki.eclipse.org/Command_Core_Expressions)
   - [Maven Tycho](https://www.eclipse.org/tycho/sitedocs/index.html) and [Maven Tycho Extra](https://www.eclipse.org/tycho/sitedocs-extras/index.html)
@@ -209,7 +213,8 @@
   - [Eclipse IDE Plug-in Development: Plug-ins, Features, Update Sites and IDE Extensions](http://www.vogella.com/tutorials/EclipsePlugin/article.html)
   - [Eclipse Articles, Tutorials, Demos, Books, and More](https://wiki.eclipse.org/Eclipse_Articles,_Tutorials,_Demos,_Books,_and_More)
   - [Interfacing to Eclipse STD view](https://www.slideshare.net/nonty/l0043-interfacing-to-eclipse-standard-views)
-- Divers / Documentations
+
+### Divers / Documentations
   - [CompileCommand JVM option](https://jpbempel.blogspot.fr/2016/03/compilecommand-jvm-option.html)
   - [File Attributes in Java NIO.2](http://jakubstas.com/file-attributes-nio-2/)
   - [Lazy Initialization in Java](http://antrix.net/posts/2012/java-lazy-initialization/)
@@ -231,7 +236,11 @@
   - [Antrix](http://antrix.net/posts/)
   - [Java and Command Line Injections in Windows](https://codewhitesec.blogspot.com/2016/02/java-and-command-line-injections-in-windows.html)
   - [Creating a Java Compiler Plugin](https://www.baeldung.com/java-build-compiler-plugin)
-- Présentations
+  - [Double Buffering and Page Flipping](https://docs.oracle.com/javase/tutorial/extra/fullscreen/doublebuf.html)
+  - [JavaFX: Getting Started with JavaFX](https://docs.oracle.com/javase/8/javafx/get-started-tutorial/title.htm)
+
+### Présentations
+
   - [JDK 9: the performance bits or why you would really want to upgrade to Java 9 by Dmitry Vyazelenko](https://www.youtube.com/watch?v=s31xjuWcD54&list=PL8mwveq-6sKZdfKEji7rpLkKZbbcMSCjr&index=7) (Voxxed Days Zurich 2018)
 
 ## C++
@@ -370,6 +379,11 @@ Voir également : [Windows](Windows).
 - [A complete idiot’s guide to git-svn-migrate ](http://john.albin.net/git/git-svn-migrate)
 - [gitweb + apache + gentoo](http://www.philsergi.com/2008/04/gitweb-apache-gentoo.html)
 - [From a shell script, how can I filter out files matching .gitignore?](https://stackoverflow.com/questions/50911411/from-a-shell-script-how-can-i-filter-out-files-matching-gitignore/50912686?noredirect=1#comment95526498_50912686) (et la commande `git check-ignore` qui affiche tous les fichiers matchant une règle d'un fichier `.gitignore`, mais qui n'indique pas si le fichier sera ignoré !).
+- [gitrevisions - Specifying revisions and ranges for Git](https://git-scm.com/docs/gitrevisions)
+
+## Sécurité
+
+- [Don't publicly expose .git or how we downloaded your website's sourcecode - An analysis of Alexa's 1M](https://en.internetwache.org/dont-publicly-expose-git-or-how-we-downloaded-your-websites-sourcecode-an-analysis-of-alexas-1m-28-07-2015/)
 
 Voir également : [Git](GIT).
 
