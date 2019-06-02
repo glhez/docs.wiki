@@ -85,6 +85,7 @@
 ## VPN
 
 - [VPN - a Very Precarious Narrative](https://schub.io/blog/2019/04/08/very-precarious-narrative.html)
+- [The Missing Wireguard Documentation](https://github.com/pirate/wireguard-docs)
 
 # User Interface / Experience
 
@@ -154,7 +155,7 @@
   - [QunitJs](http://qunitjs.com/intro/) (Test unitaire Javascript)
   - [Reading files in JavaScript using the File APIs](https://www.html5rocks.com/en/tutorials/file/dndfiles/)
 - Serveur Apache/Nginx
-  - [What is the Apache Scoreboard?(http://g33kinfo.com/info/archives/6641)
+  - [What is the Apache Scoreboard?](http://g33kinfo.com/info/archives/6641)
   - [absolute_redirect](http://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)
 
 
@@ -163,6 +164,8 @@
 <span id="gldocs-webndev"></span>
 
 ## Maven
+
+Voir également [Maven](Maven).
 
 - [Expression Maven Plugin](https://github.com/jdcasey/expression-maven-plugin)
 - [Trema Maven Plugin](https://netceteragroup.github.io/trema-maven/) : pour l'internationalisation d'applications.
@@ -223,21 +226,27 @@
   - (Java 9) [Five Command Line Options To Hack The Java 9 Module System](https://blog.codefx.org/java/five-command-line-options-to-hack-the-java-9-module-system/)
   - (Java 9) [Successful modularity depends on your dependency model](http://www.theserverside.com/feature/Successful-modularity-depends-on-your-dependency-model)
   - Java Compiler: [6](http://docs.oracle.com/javase/6/docs/api/javax/tools/JavaCompiler.html), [7](http://docs.oracle.com/javase/7/docs/api/javax/tools/JavaCompiler.html), [8](http://docs.oracle.com/javase/8/docs/api/javax/tools/JavaCompiler.html) and [9](http://docs.oracle.com/javase/9/docs/api/javax/tools/JavaCompiler.html)
+    - [Creating a Java Compiler Plugin](https://www.baeldung.com/java-build-compiler-plugin)
   - [Applets and Java Web Start Applications (Chapter 16)](https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/plugin.html)
   - [Java 9 Module Layer](https://docs.oracle.com/javase/9/docs/api/java/lang/ModuleLayer.html)
   - [Close Encounters of The Java Memory Model Kind](https://shipilev.net/blog/2016/close-encounters-of-jmm-kind/)
-  - [Arrays of Wisdom of the Ancients](https://shipilev.net/blog/2016/arrays-wisdom-ancients/)
   - [Java 11 HTTP/2 API Tutorial](https://blog.codefx.org/java/http-2-api-tutorial/)
   - [Running Java as a script (Scripting Java 11, Shebang And All)](https://blog.codefx.org/java/scripting-java-shebang/)
-  - [JVM Anatomy Park #22: Safepoint Polls](https://shipilev.net/jvm-anatomy-park/22-safepoint-polls/)
-    - [Empty methods noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54001417/empty-methods-noticeably-slower-in-java-11-than-java-8)
-    - [Consuming stack traces noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54008778/consuming-stack-traces-noticeably-slower-in-java-11-than-java-8)
   - [Code Review Checklist: Java Concurrency](https://github.com/code-review-checklists/java-concurrency)
   - [Antrix](http://antrix.net/posts/)
-  - [Java and Command Line Injections in Windows](https://codewhitesec.blogspot.com/2016/02/java-and-command-line-injections-in-windows.html)
-  - [Creating a Java Compiler Plugin](https://www.baeldung.com/java-build-compiler-plugin)
   - [Double Buffering and Page Flipping](https://docs.oracle.com/javase/tutorial/extra/fullscreen/doublebuf.html)
   - [JavaFX: Getting Started with JavaFX](https://docs.oracle.com/javase/8/javafx/get-started-tutorial/title.htm)
+
+### Benchmark / Profiling
+
+- [Arrays of Wisdom of the Ancients](https://shipilev.net/blog/2016/arrays-wisdom-ancients/)
+- [JVM Anatomy Park #22: Safepoint Polls](https://shipilev.net/jvm-anatomy-park/22-safepoint-polls/)
+  - [Empty methods noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54001417/empty-methods-noticeably-slower-in-java-11-than-java-8)
+  - [Consuming stack traces noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54008778/consuming-stack-traces-noticeably-slower-in-java-11-than-java-8)
+
+### Sécurité
+
+- [Java and Command Line Injections in Windows](https://codewhitesec.blogspot.com/2016/02/java-and-command-line-injections-in-windows.html)
 
 ### Présentations
 
@@ -266,8 +275,6 @@
   - [Java 9 Resources – Talks, Articles, Repos, Blogs, Books And Courses](https://blog.codefx.org/java/java-9-resources-talks-articles-blogs-books-courses/)
 - [SEI CERT Coding Standards](https://www.securecoding.cert.org/confluence/display/seccode/SEI+CERT+Coding+Standards) (Java, C/C++)
 - [Rosetta Code](https://rosettacode.org/wiki/Rosetta_Code): une sorte de wikipédia dédié au code et aux algorithmes.
-
-
 
 Voir également: [Java](java.md), [SQL](sql.md).
 
