@@ -94,6 +94,9 @@
 - [Calculating Color Contrast](https://24ways.org/2010/calculating-color-contrast)
 - [Checkpoint 2.2 - Ensure that foreground and background color combinations provide sufficient contrast when viewed by someone having color deficits or when viewed on a black and white screen](https://www.w3.org/TR/AERT/#color-contrast) (from *Techniques For Accessibility Evaluation And Repair Tools*)
 - [How to simplify your design](https://uxplanet.org/how-to-simplify-your-design-69d97fde11b9)
+- [UI cheat sheets: buttons](https://uxdesign.cc/ui-cheat-sheets-buttons-7329ed9d6112)
+  - [Make sense of rounded corners on buttons](https://uxdesign.cc/make-sense-of-rounded-corners-on-buttons-dfc8e13ea7f7)
+  - [Buttons: floating action button](https://material.io/design/components/buttons-floating-action-button.html#)
 
 # Développement Web
 <span id="gldocs-webdev"></span>
@@ -113,6 +116,7 @@
   - [SQLPad](https://github.com/rickbergfalk/sqlpad): outils pour gérer différentes bases et basé sur NodeJS.
   - [ServerHunter](https://www.serverhunter.com/?search=5B1-7B9-729)
   - [The Front-End Checklist](https://frontendchecklist.io/)
+  - [Accessible colors](http://accessible-colors.com/)
 - CSS
   - [Transformation CSS3](http://westciv.com/tools/3Dtransforms/index.html)
   - [Générateur de CSS 3.1 Gradient](http://www.css3factory.com/linear-gradients/), [Un autre](http://www.colorzilla.com/gradient-editor)
