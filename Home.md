@@ -8,6 +8,14 @@
 - [A propos de la durée de conservation des logs de connexion](https://korben.info/a-propos-de-duree-de-conservation-logs-de-connexion.html)
 - [Windows Privacy Tweaker](https://www.phrozen.io/freeware/windows-privacy-tweaker/) et [Microsoft](https://sebsauvage.net/wiki/doku.php?id=microsoft)
 - [Firefox Monitor](https://monitor.firefox.com/)
+- RGPD pour les développeurs
+  - [Kit développeur](https://www.cnil.fr/fr/kit-developpeur)
+  - [Les concepts clés](https://design.cnil.fr/concepts/)
+
+## Outils de Déchiffrement ransomware
+
+- [No More Ransom](https://www.nomoreransom.org/fr/decryption-tools.html)
+
 
 ## VirtualBox
 
@@ -67,6 +75,8 @@
 - [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)
 - [Awesomes Uses](https://github.com/wesbos/awesome-uses)
 - [FiraCode development font](https://github.com/tonsky/FiraCode)
+- [Unraveling
+the JPEG](https://parametric.press/issue-01/unraveling-the-jpeg/)
 
 # Sécurité
 
