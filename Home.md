@@ -1,6 +1,11 @@
 # Général
 <span id="gldocs-general"></span>
 
+## Autres références
+
+- [Professional Programming](https://github.com/charlax/professional-programming)
+-
+
 ## Vie privée
 
 - [Fake Name Generator](http://www.fakenamegenerator.com/gen-random-fr-fr.php)
@@ -43,6 +48,7 @@
 - Editeurs / Markdown :
   - [Markable.in](http://markable.in/editor) : éditeur Markdown online.
   - [CuteMarkEd](https://github.com/cloose/CuteMarkEd) : editeur Markdown offline
+  - [ASCII Table Generator](https://ozh.github.io/ascii-tables/)
 - Documentations :
   - [Devdocs](http://devdocs.io/) : documentations en vrac
 - Traitement photo / vidéo
@@ -85,6 +91,7 @@ the JPEG](https://parametric.press/issue-01/unraveling-the-jpeg/)
 - [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
 - [Password Managers: Under the Hood of Secrets Management](https://www.securityevaluators.com/casestudies/password-manager-hacking/)
 - [DNS Hijacking Abuses Trust In Core Internet Service](https://blog.talosintelligence.com/2019/04/seaturtle.html)
+- [RFC 8484: DNS Queries over HTTPS (DoH)](https://www.bortzmeyer.org/8484.html)
 
 ## CloudFlare
 
@@ -215,6 +222,8 @@ Voir également [Maven](Maven).
   - [Retrofit](http://square.github.io/retrofit/): transformer des API HTTP en Java.
   - [OkHTTP](https://square.github.io/okhttp/): client HTTP/HTTP2 en Java.
   - [jsoup: Java HTML Parser](https://jsoup.org/)
+  - [Bean Mirror](https://github.com/Elopteryx/bean-mirror/): Bean Mirror is a fluent, type-safe reflection library for the latest Java versions.
+  - [Immutables](https://immutables.github.io/): Java annotation processors to generate simple, safe and consistent value objects. Do not repeat yourself, try Immutables, the most comprehensive tool in this field!
 
 ### Android
   - [Flutter.io](https://flutter.io/)
