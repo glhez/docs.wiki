@@ -259,6 +259,7 @@ Voir également [Maven](Maven).
   - [Antrix](http://antrix.net/posts/)
   - [Double Buffering and Page Flipping](https://docs.oracle.com/javase/tutorial/extra/fullscreen/doublebuf.html)
   - [JavaFX: Getting Started with JavaFX](https://docs.oracle.com/javase/8/javafx/get-started-tutorial/title.htm)
+  - [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html)
 
 ### Benchmark / Profiling
 
@@ -266,6 +267,7 @@ Voir également [Maven](Maven).
 - [JVM Anatomy Park #22: Safepoint Polls](https://shipilev.net/jvm-anatomy-park/22-safepoint-polls/)
   - [Empty methods noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54001417/empty-methods-noticeably-slower-in-java-11-than-java-8)
   - [Consuming stack traces noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54008778/consuming-stack-traces-noticeably-slower-in-java-11-than-java-8)
+- [Why does allocating a single 2D array take longer than a loop allocating multiple 1D arrays of the same total size and shape?](https://stackoverflow.com/questions/58158445/why-does-allocating-a-single-2d-array-take-longer-than-a-loop-allocating-multipl#58158445)
 
 ### Sécurité
 
