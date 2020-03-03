@@ -45,6 +45,7 @@
   - [Editorconfig](https://editorconfig.org/): permet de configurer certains aspects des éditeurs avec une configuration par défaut (sur les tabulations, fin de ligne, etc).
   - [Firefox Send](https://send.firefox.com/): envoi de fichier de façon confidentielle et chiffrée
   - [HxD - Freeware Hex Editor and Disk Editor](https://mh-nexus.de/en/hxd/)
+  - [I Hate Regex](https://ihateregex.io/playground#)
 - Editeurs / Markdown :
   - [Markable.in](http://markable.in/editor) : éditeur Markdown online.
   - [CuteMarkEd](https://github.com/cloose/CuteMarkEd) : editeur Markdown offline
