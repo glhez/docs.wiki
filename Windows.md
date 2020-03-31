@@ -24,7 +24,7 @@ Sous Windows 10:
 
 Il faut rechercher les paramètres de contrôle de compte d'utilisateur (UAC) : la valeur par défaut est _M'avertir uniquement quand des applications tentent d'apporter des modifications à mon ordinateur_ (sur l'échelle, c'est le niveau juste avant le plus haut).
 
-Il faut passer l'option au niveau inférieur (niveau juste après le plus bas). 
+Il faut passer l'option au niveau inférieur (niveau juste après le plus bas).
 
 **Note :** si ce n'est pas recommandé par Microsoft, cela permet toutefois de continuer de faire autre chose, certains programmes étant parfois pernicieux à demander des permissions au moment où ils ne devraient pas.
 
@@ -35,7 +35,30 @@ Il faut passer l'option au niveau inférieur (niveau juste après le plus bas).
 
 Si le fichier XML est facile à éditer, l'import ne fonctionne que par profil par défaut et n'est donc pas utilisable pour corriger les déficiences de l'outil telle que l'impossibilité d'épingler deux fois la même application mais avec des paramètres différents (version à la date d'écriture : 10.0.17763.379)
 
+# Réparer (?) les Jump List sous Windows 10
+
+Les *Jump List* ([voir ici][1] pour une lecture technique) permettent d'accéder aux fichiers récemment ouvert dans/épinglés pour une application.
+
+Ils sont stockés sous forme de fichiers dans les dossiers suivants:
+
+- Fichiers récents: `%APPDATA%\Roaming\Microsoft\Windows\Recent\AutomaticDestinations`
+- Fichiers épinglés: `%APPDATA%\Roaming\Microsoft\Windows\Recent\CustomDestinations`
+
+Si la *Jump List* échoue, on peut aussi purger la liste des fichiers récents (ça peut aider).
+
+On peut trouver ça comme erreur dans l'observateur d'événements:
+
+```
+Impossible de démarrer un serveur DCOM : {C82192EE-6CB5-4BC0-9EF0-FB818773790A}. L’erreur
+« 2147943140 »
+s’est produite lors du démarrage de la commande :
+C:\WINDOWS\System32\rundll32.exe shell32.dll,SHCreateLocalServerRunDll {c82192ee-6cb5-4bc0-9ef0-fb818773790a} -Embedding
+```
+
+On peut trouver la CLSID via la base de registre : `Ordinateur\HKEY_CLASSES_ROOT\CLSID\{c82192ee-6cb5-4bc0-9ef0-fb818773790a}` qui donne `JumpViewExecuteHelper`.
 
 
+
+[1]: https://www.blackbagtech.com/blog/windows-10-jump-list-forensics/
 
 

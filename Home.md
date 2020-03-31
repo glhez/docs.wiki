@@ -383,7 +383,9 @@ Voir également : [Linux](Linux).
 
 - [Windows 10 et vie privée : les options à ne pas oublier](http://www.nextinpact.com/news/95988-windows-10-et-vie-privee-options-a-ne-pas-oublier.htm)
 - [Comment autoriser le lancement de certains logiciels avec les droits Admin sans avoir à donner son mot de passe Administrateur ?](http://korben.info/autoriser-lancement-de-certains-logiciels-droits-admin-a-donner-de-passe-administrateur.html)
-- [Blackbird](http://getblackbird.net/) _Windows privacy, security and performance_ (plus maitenu ?)
+- [Blackbird](http://getblackbird.net/) _Windows privacy, security and performance_ (plus maintenu ?)
+- [Jump List Forensics](https://www.blackbagtech.com/blog/windows-10-jump-list-forensics/)
+- [Troubleshooting a DCOM issue: Case Study](https://blogs.msdn.microsoft.com/carlos/2008/11/25/troubleshooting-a-dcom-issue-case-study/)
 
 Voir également : [Windows](Windows).
 
