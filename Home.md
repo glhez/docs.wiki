@@ -4,7 +4,7 @@
 ## Autres références
 
 - [Professional Programming](https://github.com/charlax/professional-programming)
--
+
 
 ## Vie privée
 

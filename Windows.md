@@ -41,8 +41,8 @@ Les *Jump List* ([voir ici][1] pour une lecture technique) permettent d'accéder
 
 Ils sont stockés sous forme de fichiers dans les dossiers suivants:
 
-- Fichiers récents: `%APPDATA%\Roaming\Microsoft\Windows\Recent\AutomaticDestinations`
-- Fichiers épinglés: `%APPDATA%\Roaming\Microsoft\Windows\Recent\CustomDestinations`
+- Fichiers récents: `%APPDATA%\Microsoft\Windows\Recent\AutomaticDestinations`
+- Fichiers épinglés: `%APPDATA%\Microsoft\Windows\Recent\CustomDestinations`
 
 Si la *Jump List* échoue, on peut aussi purger la liste des fichiers récents (ça peut aider).
 
