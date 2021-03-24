@@ -209,6 +209,7 @@ Voir également [Maven](Maven).
   - [Java Concurrency Stress](https://wiki.openjdk.java.net/display/CodeTools/jcstress)
   - [Spring Initializr](http://start.spring.io/) : constructeur de squelette d'applications Spring.
   - [Chronon](http://chrononsystems.com) : _Chronon, a DVR for Java. Record your entire java program. Replay on any machine._
+  - [Java Almanac](https://javaalmanac.io/)
 
 ### Framework
   - [Lanterna](https://github.com/mabe02/lanterna) : "IHM" en Curses.
@@ -316,6 +317,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Filenames in Shell](http://www.dwheeler.com/essays/filenames-in-shell.html)
 - [How can I use array variables?](http://mywiki.wooledge.org/BashFAQ/005)
 - [Pure Bash Bible](https://github.com/dylanaraps/pure-bash-bible)
+- [How to add localization support to your bash scripts](https://mywiki.wooledge.org/BashFAQ/098)
 
 ## Sécurité
 
