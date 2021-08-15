@@ -20,6 +20,7 @@
   - [sed](SED)
   - [SSH et Putty](SSH-et-Putty)
   - [Maven](Maven)
+  - [The GIMP](GIMP)
 - Systèmes d'exploitation
   - [Windows](Windows)
   - [Linux](Linux)
