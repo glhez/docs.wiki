@@ -1,5 +1,10 @@
 # Maven
 
+- [Maven](#maven)
+  - [maven-release-plugin](#maven-release-plugin)
+    - [The version could not be updated](#the-version-could-not-be-updated)
+
+
 ## maven-release-plugin
 
 ### The version could not be updated
@@ -8,7 +13,7 @@ Voir le fichier [AbstractRewritePomsPhase][1].
 
 En lançant le goal `release:prepare`, on peut obtenir cette exception Java:
 
-```
+```text
 org.apache.maven.shared.release.ReleaseFailureException: The version could not be updated: ${intdep.version}
     at org.apache.maven.shared.release.phase.AbstractRewritePomsPhase.rewriteArtifactVersions (AbstractRewritePomsPhase.java:593)
     at org.apache.maven.shared.release.phase.AbstractRewritePomsPhase.transformDocument (AbstractRewritePomsPhase.java:310)
@@ -36,7 +41,6 @@ Dans ce cas là, `${project.version}` sera évaluée à `1` mais au niveau du pa
 2. Utiliser `${project.version}` pour les dépendances de plugin au sein d'un même dépôt GIT et uniquement dés lors qu'il n'y a aucune réutilisation des poms parent en dehors de ce dépôt GIT.
 3. Remonter la partie du `<pluginManagement />` référençant la dépendance dans le pom parent et laisser les enfants se charger de la configuration.
 4. Ecrire en dur la version de ces dépendances si cette version n'est présente qu'une seule fois, sinon la déclarer dans les `<properties />` du pom et s'en servir.
-
 
 [1]: https://gitbox.apache.org/repos/asf?p=maven-release.git;a=blob;f=maven-release-manager/src/main/java/org/apache/maven/shared/release/phase/AbstractRewritePomsPhase.java;h=f4d19c9c414bc25c72303908bd097c309b2bd88f;hb=49a7f44a228c54a634a3a4c105f14b8282d3ed3f#l593
 [2]: https://github.com/glhez/project-settings/

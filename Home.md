@@ -1,12 +1,72 @@
-# Général
+# Home
+
+- [Home](#home)
+  - [Général](#général)
+    - [Autres références](#autres-références)
+    - [Vie privée](#vie-privée)
+    - [Outils de Déchiffrement ransomware](#outils-de-déchiffrement-ransomware)
+    - [VirtualBox](#virtualbox)
+    - [Blogs](#blogs)
+    - [Outils](#outils)
+    - [Divers](#divers)
+  - [Sécurité](#sécurité)
+    - [CloudFlare](#cloudflare)
+    - [VPN](#vpn)
+  - [User Interface / Experience](#user-interface--experience)
+  - [Développement Web](#développement-web)
+    - [Outils](#outils-1)
+    - [CMS](#cms)
+    - [Q/A](#qa)
+    - [Documentations](#documentations)
+  - [Développement Java / Scala / C++ (etc)](#développement-java--scala--c-etc)
+    - [Maven](#maven)
+    - [Java](#java)
+      - [Outils](#outils-2)
+      - [Framework](#framework)
+      - [Android](#android)
+      - [Eclipse](#eclipse)
+      - [Divers / Documentations](#divers--documentations)
+      - [Benchmark / Profiling](#benchmark--profiling)
+      - [Sécurité](#sécurité-1)
+      - [Présentations](#présentations)
+    - [C++](#c)
+    - [SQL](#sql)
+    - [Outils](#outils-3)
+  - [Blogs / Wiki](#blogs--wiki)
+  - [Bash and Shell programming](#bash-and-shell-programming)
+    - [Bash](#bash)
+    - [Sécurité](#sécurité-2)
+    - [Shell](#shell)
+    - [Sed](#sed)
+  - [Linux](#linux)
+    - [General](#general)
+    - [Outils](#outils-4)
+    - [Gentoo](#gentoo)
+    - [RAID](#raid)
+    - [Distributions](#distributions)
+  - [Windows](#windows)
+  - [SSH et Putty](#ssh-et-putty)
+    - [Documentations](#documentations-1)
+    - [Outils](#outils-5)
+  - [GIT](#git)
+    - [Outils](#outils-6)
+    - [Q / A](#q--a)
+    - [Sécurité](#sécurité-3)
+  - [Hardware / PC](#hardware--pc)
+    - [Monter un PC](#monter-un-pc)
+  - [Jeux et algorithmes](#jeux-et-algorithmes)
+    - [Algorithmes](#algorithmes)
+    - [Emulations](#emulations)
+
+## Général
+
 <span id="gldocs-general"></span>
 
-## Autres références
+### Autres références
 
 - [Professional Programming](https://github.com/charlax/professional-programming)
 
-
-## Vie privée
+### Vie privée
 
 - [Fake Name Generator](http://www.fakenamegenerator.com/gen-random-fr-fr.php)
 - [OpenNIC](https://www.opennicproject.org/)
@@ -17,24 +77,23 @@
   - [Kit développeur](https://www.cnil.fr/fr/kit-developpeur)
   - [Les concepts clés](https://design.cnil.fr/concepts/)
 
-## Outils de Déchiffrement ransomware
+### Outils de Déchiffrement ransomware
 
 - [No More Ransom](https://www.nomoreransom.org/fr/decryption-tools.html)
 
-
-## VirtualBox
+### VirtualBox
 
 - [Lister les disques physiques](https://stackoverflow.com/questions/327718/how-to-list-physical-disks)
 - [Donner accès aux disques physiques](http://www.sysprobs.com/access-physical-disk-virtualbox-desktop-virtualization-software)
 - [Advanced Topics (doc VirtualBox)](https://www.virtualbox.org/manual/ch09.html#idp13645936)
 
-## Blogs
+### Blogs
 
 - [Troy Hunt](https://www.troyhunt.com)
   - [Going dark: online privacy and anonymity for normal people](https://www.troyhunt.com/going-dark-online-privacy-and-anonymity-for-normal-people/)
   - [OWASP Top 10 for .NET developers part 9: Insufficient Transport Layer Protection](https://www.troyhunt.com/owasp-top-10-for-net-developers-part-9/)
 
-## Outils
+### Outils
 
 - Divers :
   - [Duratio](http://durat.io) : calculator for time expressions
@@ -74,7 +133,7 @@
   - [Radicle](http://www.radicle.xyz/): A peer-to-peer stack for code collaboration (un mélange de GIT et de gestion d'issue).
 - [ColorHunt](http://www.colorhunt.co)
 
-## Divers
+### Divers
 
 - [Type de prises électriques](http://www.worldstandards.eu/electricity/plugs-and-sockets/)
 - [You Only Need to Wipe a Disk Once to Securely Erase It](https://www.howtogeek.com/115573/htg-explains-why-you-only-have-to-wipe-a-disk-once-to-erase-it/)
@@ -85,7 +144,7 @@
 - [Unraveling
 the JPEG](https://parametric.press/issue-01/unraveling-the-jpeg/)
 
-# Sécurité
+## Sécurité
 
 - [XXE that can Bypass WAF Protection](https://lab.wallarm.com/xxe-that-can-bypass-waf-protection-98f679452ce0)
 - [Awesome WAF](https://github.com/0xInfection/Awesome-WAF#how-wafs-work)
@@ -94,18 +153,18 @@ the JPEG](https://parametric.press/issue-01/unraveling-the-jpeg/)
 - [DNS Hijacking Abuses Trust In Core Internet Service](https://blog.talosintelligence.com/2019/04/seaturtle.html)
 - [RFC 8484: DNS Queries over HTTPS (DoH)](https://www.bortzmeyer.org/8484.html)
 
-## CloudFlare
+### CloudFlare
 
 - [CloudFlair: Bypassing Cloudflare using Internet-wide scan data](https://blog.christophetd.fr/bypassing-cloudflare-using-internet-wide-scan-data/)
 - [Don't trust Cloudflare](https://write.lain.haus/thufie/dont-trust-cloudflare)
 - [Cloudfare Scrape: A Python module to bypass Cloudflare's anti-bot page](https://github.com/Anorov/cloudflare-scrape)
 
-## VPN
+### VPN
 
 - [VPN - a Very Precarious Narrative](https://schub.io/blog/2019/04/08/very-precarious-narrative.html)
 - [The Missing Wireguard Documentation](https://github.com/pirate/wireguard-docs)
 
-# User Interface / Experience
+## User Interface / Experience
 
 - [Redesigning Github repository page](https://tonsky.me/blog/github-redesign/)
 - [PageDraw](https://github.com/Pagedraw/pagedraw)
@@ -116,10 +175,11 @@ the JPEG](https://parametric.press/issue-01/unraveling-the-jpeg/)
   - [Make sense of rounded corners on buttons](https://uxdesign.cc/make-sense-of-rounded-corners-on-buttons-dfc8e13ea7f7)
   - [Buttons: floating action button](https://material.io/design/components/buttons-floating-action-button.html#)
 
-# Développement Web
+## Développement Web
+
 <span id="gldocs-webdev"></span>
 
-## Outils
+### Outils
 
 - Général
   - [Color Scheme Generator](http://paletton.com/)
@@ -145,17 +205,17 @@ the JPEG](https://parametric.press/issue-01/unraveling-the-jpeg/)
   - [JSAWK](https://github.com/micha/jsawk)
   - [Javascript Garden](https://bonsaiden.github.io/JavaScript-Garden)
 
-## CMS
+### CMS
 
 - [Getgrav](https://getgrav.org/)
 
-## Q/A
+### Q/A
 
 - [Filtre "niveau de gris"](https://stackoverflow.com/questions/609273/convert-an-image-to-grayscale-in-html-css)
 - [Right-pad values with XSLT](https://pragmaticintegrator.wordpress.com/2014/10/19/right-pad-values-with-xslt/)
 - [Fonctions spécifiques LESS](http://lesscss.org/functions/#color-operations-mix)
 
-## Documentations
+### Documentations
 
 - Général
   - [Mozilla Developer Central](https://developer.mozilla.org/fr/)
@@ -180,12 +240,11 @@ the JPEG](https://parametric.press/issue-01/unraveling-the-jpeg/)
   - [What is the Apache Scoreboard?](http://g33kinfo.com/info/archives/6641)
   - [absolute_redirect](http://nginx.org/en/docs/http/ngx_http_core_module.html#absolute_redirect)
 
+## Développement Java / Scala / C++ (etc)
 
-
-# Développement Java / Scala / C++ (etc)
 <span id="gldocs-webndev"></span>
 
-## Maven
+### Maven
 
 Voir également [Maven](Maven).
 
@@ -197,74 +256,80 @@ Voir également [Maven](Maven).
 - [properties-maven-plugin](http://www.mojohaus.org/properties-maven-plugin/plugin-info.html)
 - [Comparison of two versions of a jar archive](https://github.com/siom79/japicmp)
 
-## Java
+### Java
 
-### Outils
-  - [Map Struct](http://mapstruct.org/) + [plugin Eclipse](https://marketplace.eclipse.org/content/mapstruct-eclipse-plugin): permet de mapper des données plus facilement.
-  - [JMH - Java Microbenchmark Harness](http://openjdk.java.net/projects/code-tools/jmh/) : pour benchmarker en Java
-    - [tutoriel et exemples](http://tutorials.jenkov.com/java-performance/jmh.html#your-first-jmh-benchmark)
-    - [StringBuffer and StringBuilder performance with JMH](http://alblue.bandlem.com/2016/04/jmh-stringbuffer-stringbuilder.html)
-  - [Flow](http://findtheflow.io/)
-  - [Glowroot](https://glowroot.org/features.html) (APM, comme AppDynamics ou Nudge mais sous licence APL2.0).
-  - [Java Concurrency Stress](https://wiki.openjdk.java.net/display/CodeTools/jcstress)
-  - [Spring Initializr](http://start.spring.io/) : constructeur de squelette d'applications Spring.
-  - [Chronon](http://chrononsystems.com) : _Chronon, a DVR for Java. Record your entire java program. Replay on any machine._
-  - [Java Almanac](https://javaalmanac.io/)
+#### Outils
 
-### Framework
-  - [Lanterna](https://github.com/mabe02/lanterna) : "IHM" en Curses.
-  - [Assertj](https://joel-costigliola.github.io/assertj)
-  - [Pegdown](https://github.com/sirthias/pegdown) : librairie Java pour formatter en HTML du markdown.
-  - [FXGL](https://github.com/AlmasB/FXGL)
-  - [jOOQ](https://www.jooq.org/)
-  - [JUnit 5 Docker](https://github.com/FaustXVI/junit5-docker) et sa [présentation](https://www.youtube.com/watch?v=4RsJjE-K3iA) (vers 18:20)
-  - [Dagger](https://google.github.io/dagger): injection de dépendance version Google.
-  - [WireMock](http://wiremock.org/): simule un serveur HTTP ainsi que des APIs HTTP (REST, etc).
-  - [Awaitility](https://github.com/awaitility/awaitility): framework de test à condition asynchrones.
-  - [Retrofit](http://square.github.io/retrofit/): transformer des API HTTP en Java.
-  - [OkHTTP](https://square.github.io/okhttp/): client HTTP/HTTP2 en Java.
-  - [jsoup: Java HTML Parser](https://jsoup.org/)
-  - [Bean Mirror](https://github.com/Elopteryx/bean-mirror/): Bean Mirror is a fluent, type-safe reflection library for the latest Java versions.
-  - [Immutables](https://immutables.github.io/): Java annotation processors to generate simple, safe and consistent value objects. Do not repeat yourself, try Immutables, the most comprehensive tool in this field!
+- [Map Struct](http://mapstruct.org/) + [plugin Eclipse](https://marketplace.eclipse.org/content/mapstruct-eclipse-plugin): permet de mapper des données plus facilement.
+- [JMH - Java Microbenchmark Harness](http://openjdk.java.net/projects/code-tools/jmh/) : pour benchmarker en Java
+  - [tutoriel et exemples](http://tutorials.jenkov.com/java-performance/jmh.html#your-first-jmh-benchmark)
+  - [StringBuffer and StringBuilder performance with JMH](http://alblue.bandlem.com/2016/04/jmh-stringbuffer-stringbuilder.html)
+- [Flow](http://findtheflow.io/)
+- [Glowroot](https://glowroot.org/features.html) (APM, comme AppDynamics ou Nudge mais sous licence APL2.0).
+- [Java Concurrency Stress](https://wiki.openjdk.java.net/display/CodeTools/jcstress)
+- [Spring Initializr](http://start.spring.io/) : constructeur de squelette d'applications Spring.
+- [Chronon](http://chrononsystems.com) : *Chronon, a DVR for Java. Record your entire java program. Replay on any machine._
+- [Java Almanac](https://javaalmanac.io/)
 
-### Android
-  - [Flutter.io](https://flutter.io/)
+#### Framework
 
-### Eclipse
-  - [Productizing an Eclipse Offering](https://wiki.eclipse.org/The_Official_Eclipse_FAQs#Productizing_an_Eclipse_Offering)
-  - [Command Core Expressions](https://wiki.eclipse.org/Command_Core_Expressions)
-  - [Maven Tycho](https://www.eclipse.org/tycho/sitedocs/index.html) and [Maven Tycho Extra](https://www.eclipse.org/tycho/sitedocs-extras/index.html)
-  - [Building Eclipse IDE from scratch - how to choose CDT over JDT?](https://stackoverflow.com/questions/37929070/building-eclipse-ide-from-scratch-how-to-choose-cdt-over-jdt)
-  - [Equinox / p2 /Publisher](https://wiki.eclipse.org/Equinox/p2/Publisher)
-  - [Tycho / Target Platform](https://wiki.eclipse.org/Tycho/Target_Platform)
-  - [Eclipse Tycho for building Eclipse Plug-ins, OSGi bundles and RCP applications - Tutorial](http://www.vogella.com/tutorials/EclipseTycho/article.html)
-  - [Eclipse IDE Plug-in Development: Plug-ins, Features, Update Sites and IDE Extensions](http://www.vogella.com/tutorials/EclipsePlugin/article.html)
-  - [Eclipse Articles, Tutorials, Demos, Books, and More](https://wiki.eclipse.org/Eclipse_Articles,_Tutorials,_Demos,_Books,_and_More)
-  - [Interfacing to Eclipse STD view](https://www.slideshare.net/nonty/l0043-interfacing-to-eclipse-standard-views)
+- [Lanterna](https://github.com/mabe02/lanterna) : "IHM" en Curses.
+- [Assertj](https://joel-costigliola.github.io/assertj)
+- [Pegdown](https://github.com/sirthias/pegdown) : librairie Java pour formatter en HTML du markdown.
+- [FXGL](https://github.com/AlmasB/FXGL)
+- [jOOQ](https://www.jooq.org/)
+- [JUnit 5 Docker](https://github.com/FaustXVI/junit5-docker) et sa [présentation](https://www.youtube.com/watch?v=4RsJjE-K3iA) (vers 18:20)
+- [Dagger](https://google.github.io/dagger): injection de dépendance version Google.
+- [WireMock](http://wiremock.org/): simule un serveur HTTP ainsi que des APIs HTTP (REST, etc).
+- [Awaitility](https://github.com/awaitility/awaitility): framework de test à condition asynchrones.
+- [Retrofit](http://square.github.io/retrofit/): transformer des API HTTP en Java.
+- [OkHTTP](https://square.github.io/okhttp/): client HTTP/HTTP2 en Java.
+- [jsoup: Java HTML Parser](https://jsoup.org/)
+- [Bean Mirror](https://github.com/Elopteryx/bean-mirror/): Bean Mirror is a fluent, type-safe reflection library for the latest Java versions.
+- [Immutables](https://immutables.github.io/): Java annotation processors to generate simple, safe and consistent value objects. Do not repeat yourself, try Immutables, the most comprehensive tool in this field!
 
-### Divers / Documentations
-  - [CompileCommand JVM option](https://jpbempel.blogspot.fr/2016/03/compilecommand-jvm-option.html)
-  - [File Attributes in Java NIO.2](http://jakubstas.com/file-attributes-nio-2/)
-  - [Lazy Initialization in Java](http://antrix.net/posts/2012/java-lazy-initialization/)
-  - [Unofficial JAXB FAQ](https://jaxb.java.net/guide/index.html)
-  - [Parsing in Java (Part 1): Structures, Trees, and Rules](https://dzone.com/articles/parsing-in-java-part-1-structures-trees-and-rules)
-  - (Java 9) [Five Command Line Options To Hack The Java 9 Module System](https://blog.codefx.org/java/five-command-line-options-to-hack-the-java-9-module-system/)
-  - (Java 9) [Successful modularity depends on your dependency model](http://www.theserverside.com/feature/Successful-modularity-depends-on-your-dependency-model)
-  - Java Compiler: [6](http://docs.oracle.com/javase/6/docs/api/javax/tools/JavaCompiler.html), [7](http://docs.oracle.com/javase/7/docs/api/javax/tools/JavaCompiler.html), [8](http://docs.oracle.com/javase/8/docs/api/javax/tools/JavaCompiler.html) and [9](http://docs.oracle.com/javase/9/docs/api/javax/tools/JavaCompiler.html)
-    - [Creating a Java Compiler Plugin](https://www.baeldung.com/java-build-compiler-plugin)
-  - [Applets and Java Web Start Applications (Chapter 16)](https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/plugin.html)
-  - [Java 9 Module Layer](https://docs.oracle.com/javase/9/docs/api/java/lang/ModuleLayer.html)
-  - [Close Encounters of The Java Memory Model Kind](https://shipilev.net/blog/2016/close-encounters-of-jmm-kind/)
-  - [Java 11 HTTP/2 API Tutorial](https://blog.codefx.org/java/http-2-api-tutorial/)
-  - [Running Java as a script (Scripting Java 11, Shebang And All)](https://blog.codefx.org/java/scripting-java-shebang/)
-  - [Code Review Checklist: Java Concurrency](https://github.com/code-review-checklists/java-concurrency)
-  - [Antrix](http://antrix.net/posts/)
-  - [Double Buffering and Page Flipping](https://docs.oracle.com/javase/tutorial/extra/fullscreen/doublebuf.html)
-  - [JavaFX: Getting Started with JavaFX](https://docs.oracle.com/javase/8/javafx/get-started-tutorial/title.htm)
-  - [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html)
-  - [Dealing with InterruptedException](https://www.ibm.com/developerworks/java/library/j-jtp05236/index.html)
+#### Android
 
-### Benchmark / Profiling
+- [Flutter.io](https://flutter.io/)
+
+#### Eclipse
+
+- [Productizing an Eclipse Offering](https://wiki.eclipse.org/The_Official_Eclipse_FAQs#Productizing_an_Eclipse_Offering)
+- [Command Core Expressions](https://wiki.eclipse.org/Command_Core_Expressions)
+- [Maven Tycho](https://www.eclipse.org/tycho/sitedocs/index.html) and [Maven Tycho Extra](https://www.eclipse.org/tycho/sitedocs-extras/index.html)
+- [Building Eclipse IDE from scratch - how to choose CDT over JDT?](https://stackoverflow.com/questions/37929070/building-eclipse-ide-from-scratch-how-to-choose-cdt-over-jdt)
+- [Equinox / p2 /Publisher](https://wiki.eclipse.org/Equinox/p2/Publisher)
+- [Tycho / Target Platform](https://wiki.eclipse.org/Tycho/Target_Platform)
+- [Eclipse Tycho for building Eclipse Plug-ins, OSGi bundles and RCP applications - Tutorial](http://www.vogella.com/tutorials/EclipseTycho/article.html)
+- [Eclipse IDE Plug-in Development: Plug-ins, Features, Update Sites and IDE Extensions](http://www.vogella.com/tutorials/EclipsePlugin/article.html)
+- [Eclipse Articles, Tutorials, Demos, Books, and More](https://wiki.eclipse.org/Eclipse_Articles,_Tutorials,_Demos,_Books,_and_More)
+- [Interfacing to Eclipse STD view](https://www.slideshare.net/nonty/l0043-interfacing-to-eclipse-standard-views)
+
+#### Divers / Documentations
+
+- [CompileCommand JVM option](https://jpbempel.blogspot.fr/2016/03/compilecommand-jvm-option.html)
+- [File Attributes in Java NIO.2](http://jakubstas.com/file-attributes-nio-2/)
+- [Lazy Initialization in Java](http://antrix.net/posts/2012/java-lazy-initialization/)
+- [Unofficial JAXB FAQ](https://jaxb.java.net/guide/index.html)
+- [Parsing in Java (Part 1): Structures, Trees, and Rules](https://dzone.com/articles/parsing-in-java-part-1-structures-trees-and-rules)
+- (Java 9) [Five Command Line Options To Hack The Java 9 Module System](https://blog.codefx.org/java/five-command-line-options-to-hack-the-java-9-module-system/)
+- (Java 9) [Successful modularity depends on your dependency model](http://www.theserverside.com/feature/Successful-modularity-depends-on-your-dependency-model)
+- Java Compiler: [6](http://docs.oracle.com/javase/6/docs/api/javax/tools/JavaCompiler.html), [7](http://docs.oracle.com/javase/7/docs/api/javax/tools/JavaCompiler.html), [8](http://docs.oracle.com/javase/8/docs/api/javax/tools/JavaCompiler.html) and [9](http://docs.oracle.com/javase/9/docs/api/javax/tools/JavaCompiler.html)
+  - [Creating a Java Compiler Plugin](https://www.baeldung.com/java-build-compiler-plugin)
+- [Applets and Java Web Start Applications (Chapter 16)](https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/plugin.html)
+- [Java 9 Module Layer](https://docs.oracle.com/javase/9/docs/api/java/lang/ModuleLayer.html)
+- [Close Encounters of The Java Memory Model Kind](https://shipilev.net/blog/2016/close-encounters-of-jmm-kind/)
+- [Java 11 HTTP/2 API Tutorial](https://blog.codefx.org/java/http-2-api-tutorial/)
+- [Running Java as a script (Scripting Java 11, Shebang And All)](https://blog.codefx.org/java/scripting-java-shebang/)
+- [Code Review Checklist: Java Concurrency](https://github.com/code-review-checklists/java-concurrency)
+- [Antrix](http://antrix.net/posts/)
+- [Double Buffering and Page Flipping](https://docs.oracle.com/javase/tutorial/extra/fullscreen/doublebuf.html)
+- [JavaFX: Getting Started with JavaFX](https://docs.oracle.com/javase/8/javafx/get-started-tutorial/title.htm)
+- [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html)
+- [Dealing with InterruptedException](https://www.ibm.com/developerworks/java/library/j-jtp05236/index.html)
+- [Concurrent Hash Table Designs: Synchronized, Sharding, ConcurrentHashMap, and NonBlockingHashMap](https://bluuewhale.github.io/posts/concurrent-hashmap-designs/)
+
+#### Benchmark / Profiling
 
 - [Arrays of Wisdom of the Ancients](https://shipilev.net/blog/2016/arrays-wisdom-ancients/)
 - [JVM Anatomy Park #22: Safepoint Polls](https://shipilev.net/jvm-anatomy-park/22-safepoint-polls/)
@@ -272,24 +337,24 @@ Voir également [Maven](Maven).
   - [Consuming stack traces noticeably slower in Java 11 than Java 8](https://stackoverflow.com/questions/54008778/consuming-stack-traces-noticeably-slower-in-java-11-than-java-8)
 - [Why does allocating a single 2D array take longer than a loop allocating multiple 1D arrays of the same total size and shape?](https://stackoverflow.com/questions/58158445/why-does-allocating-a-single-2d-array-take-longer-than-a-loop-allocating-multipl#58158445)
 
-### Sécurité
+#### Sécurité
 
 - [Java and Command Line Injections in Windows](https://codewhitesec.blogspot.com/2016/02/java-and-command-line-injections-in-windows.html)
 
-### Présentations
+#### Présentations
 
-  - [JDK 9: the performance bits or why you would really want to upgrade to Java 9 by Dmitry Vyazelenko](https://www.youtube.com/watch?v=s31xjuWcD54&list=PL8mwveq-6sKZdfKEji7rpLkKZbbcMSCjr&index=7) (Voxxed Days Zurich 2018)
+- [JDK 9: the performance bits or why you would really want to upgrade to Java 9 by Dmitry Vyazelenko](https://www.youtube.com/watch?v=s31xjuWcD54&list=PL8mwveq-6sKZdfKEji7rpLkKZbbcMSCjr&index=7) (Voxxed Days Zurich 2018)
 
-## C++
+### C++
 
 - [C++.com](http://www.cplusplus.com/)
 - [x64dbg](https://github.com/x64dbg/x64dbg/releases): An open-source x64/x32 debugger for windows
 
-## SQL
+### SQL
 
 - [Comparaison de différentes implémentations de SGBD](http://troels.arvin.dk/db/rdbms/)
 
-## Outils
+### Outils
 
 - [Compilateur en ligne C++](http://cpp.sh/)
 - [Compilateur ET debuggeur en line C/C++](https://www.onlinegdb.com/online_c_compiler)
@@ -297,7 +362,7 @@ Voir également [Maven](Maven).
 ## Blogs / Wiki
 
 - [Commitcode](http://www.codecommit.com/blog/)
-    - [The Magic Behind Parser Combinators](http://www.codecommit.com/blog/scala/the-magic-behind-parser-combinators)
+  - [The Magic Behind Parser Combinators](http://www.codecommit.com/blog/scala/the-magic-behind-parser-combinators)
 - [CodeFX](https://blog.codefx.org)
   - [Repackaging Exceptions In Streams](https://blog.codefx.org/java/repackaging-exceptions-streams/)
   - [Java 9 Resources – Talks, Articles, Repos, Blogs, Books And Courses](https://blog.codefx.org/java/java-9-resources-talks-articles-blogs-books-courses/)
@@ -306,10 +371,11 @@ Voir également [Maven](Maven).
 
 Voir également: [Java](java.md), [SQL](sql.md).
 
-# Bash and Shell programming
+## Bash and Shell programming
+
 <span id="gldocs-bash"></span>
 
-## Bash
+### Bash
 
 - [Manipulating Strings](http://www.linuxtopia.org/online_books/advanced_bash_scripting_guide/string-manipulation.html)
 - [The Bash Hackers Wiki](http://wiki.bash-hackers.org/)
@@ -319,23 +385,24 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Pure Bash Bible](https://github.com/dylanaraps/pure-bash-bible)
 - [How to add localization support to your bash scripts](https://mywiki.wooledge.org/BashFAQ/098)
 
-## Sécurité
+### Sécurité
 
 - [Faille Bash](http://arstechnica.com/security/2014/09/bug-in-bash-shell-creates-big-security-hole-on-anything-with-nix-in-it/)
 
-## Shell
+### Shell
 
 - [ANSI escape code](https://en.wikipedia.org/wiki/ANSI_escape_code#Sequence_elements)
 - [ShellCheck](https://github.com/koalaman/shellcheck#quoting) : outil pour valider du script (ba)sh et corriger certaines erreurs.
 
-## Sed
+### Sed
 
 - [Sed - An Introduction and tutorial](http://www.grymoire.com/Unix/Sed.html#uh-nl)
 
-# Linux
+## Linux
+
 <span id="gldocs-linux"></span>
 
-## General
+### General
 
 - [Configuration du mail](https://wiki.debian.org/sSMTP)
 - [The Screen Is All Full of Weird Characters Instead of Letters](http://www.unixguide.net/linux/faq/06.14.shtml)
@@ -344,7 +411,7 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Ubuntu Swappiness](http://korben.info/disque-dur-rame-ubuntu-swappiness.html) (gérer le passage en SWAP sur Ubuntu et probablement d'autres distributions Linux).
 - [How To Secure A Linux Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server)
 
-## Outils
+### Outils
 
 - [Générateur de CRON Jobs](http://www.csgnetwork.com/crongen.html)
 - [Un outil pour surveiller en temps réel les performances de votre machine Linux](http://korben.info/outil-surveiller-temps-reel-performances-de-machine-linux.html)
@@ -353,18 +420,18 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Minipenguin](https://github.com/huntergregal/mimipenguin) : outil pour dumper les mots de passe des utilisateurs Linux.
 - [USB Canary](https://github.com/probablynotablog/usb-canary) : permet de savoir les appareils USB connectés quand la session est verrouillée.
 - [9 commands to check hard disk partitions and disk space on Linux](http://www.binarytides.com/linux-command-check-disk-partitions/) (et surtout **cfdisk**, un fdisk en ncurse :))
-- `rlwrap` : commande Linux wrappant n'importe quel programme (ex: `rlwrap jjs`) pour pouvoir utiliser un historique de commande (via flèche haut/bas) et même faire du _reverse search_ (Ctrl R).
+- `rlwrap` : commande Linux wrappant n'importe quel programme (ex: `rlwrap jjs`) pour pouvoir utiliser un historique de commande (via flèche haut/bas) et même faire du *reverse search* (Ctrl R).
 - [`lnav`](https://github.com/tstack/lnav) : formatte les logs (ex: syslog, apache, ...) de manière avancée et colorisée.
-- [LAZY script](https://github.com/arismelachroinos/lscript): _a script for Kali Linux that automates many procedures about wifi penetration and hacking_.
+- [LAZY script](https://github.com/arismelachroinos/lscript): *a script for Kali Linux that automates many procedures about wifi penetration and hacking*.
 - [tmux](https://blog.wescale.fr/2019/03/14/tmux-diviser-pour-mieux-regner/)
 
-## Gentoo
+### Gentoo
 
 - [USE Flag Index](https://www.gentoo.org/support/use-flags/)
 - [FAQ](https://wiki.gentoo.org/wiki/FAQ#intkeyboard)
 - [USE flags explained: How Gentoo configures software](http://linuxreviews.org/gentoo/flagguide/index.html.en)
 
-## RAID
+### RAID
 
 - [Replacing a failed disk in a mdadm RAID](http://www.tjansson.dk/2013/12/replacing-a-failed-disk-in-a-mdadm-raid/)
 - [Growing a mdadm RAID by replacing disks](http://www.tjansson.dk/2015/12/growing-a-mdadm-raid-by-replacing-disks/)
@@ -374,77 +441,82 @@ Voir également: [Java](java.md), [SQL](sql.md).
 - [Why RAID 6 stops working in 2019](http://www.zdnet.com/article/why-raid-6-stops-working-in-2019/)
 - [Why RAID-5 Stops Working in 2009 – Not Necessarily](https://www.high-rely.com/blog/why-raid-5-stops-working-in-2009-not/)
 
-## Distributions
+### Distributions
 
 - [DracOS Linux](https://dracos-linux.org/) : Lightweight and Powerful Penetration Testing OS
 - [Linux Kodachi](https://www.digi77.com/linux-kodachi/) : The Secure OS
 
 Voir également : [Linux](Linux).
 
-# Windows
+## Windows
+
 <span id="gldocs-windows"></span>
 
 - [Windows 10 et vie privée : les options à ne pas oublier](http://www.nextinpact.com/news/95988-windows-10-et-vie-privee-options-a-ne-pas-oublier.htm)
 - [Comment autoriser le lancement de certains logiciels avec les droits Admin sans avoir à donner son mot de passe Administrateur ?](http://korben.info/autoriser-lancement-de-certains-logiciels-droits-admin-a-donner-de-passe-administrateur.html)
-- [Blackbird](http://getblackbird.net/) _Windows privacy, security and performance_ (plus maintenu ?)
+- [Blackbird](http://getblackbird.net/) *Windows privacy, security and performance* (plus maintenu ?)
 - [Jump List Forensics](https://www.blackbagtech.com/blog/windows-10-jump-list-forensics/)
 - [Troubleshooting a DCOM issue: Case Study](https://blogs.msdn.microsoft.com/carlos/2008/11/25/troubleshooting-a-dcom-issue-case-study/)
 
 Voir également : [Windows](Windows).
 
-# SSH et Putty
+## SSH et Putty
+
 <span id="gldocs-sshputty"></span>
 
-## Documentations
+### Documentations
+
 - [SSH et Putty](SSH%20et%20Putty)
 - [Activer l’authentification en 2 étapes pour votre serveur SSH](https://korben.info/activer-lauthentification-2-etapes-serveur-ssh.html)
 
-## Outils
+### Outils
 
 - [SSH Keybox](http://sshkeybox.com/)
 - [Kitty](http://kitty.9bis.net/) (fork de putty)
 
-# GIT
+## GIT
+
 <span id="gldocs-git"></span>
 
-## Outils
+### Outils
 
 - [An open source Git extension for versioning large files](https://git-lfs.github.com/?utm_source=github_site&utm_medium=billing_settings_link&utm_campaign=gitlfs)
 
-## Q / A
+### Q / A
 
 - [Tortoise Git asking password](https://stackoverflow.com/questions/8846972/tortoisegit-asking-password)
-- [A complete idiot’s guide to git-svn-migrate ](http://john.albin.net/git/git-svn-migrate)
+- [A complete idiot’s guide to git-svn-migrate](http://john.albin.net/git/git-svn-migrate)
 - [gitweb + apache + gentoo](http://www.philsergi.com/2008/04/gitweb-apache-gentoo.html)
 - [From a shell script, how can I filter out files matching .gitignore?](https://stackoverflow.com/questions/50911411/from-a-shell-script-how-can-i-filter-out-files-matching-gitignore/50912686?noredirect=1#comment95526498_50912686) (et la commande `git check-ignore` qui affiche tous les fichiers matchant une règle d'un fichier `.gitignore`, mais qui n'indique pas si le fichier sera ignoré !).
 - [gitrevisions - Specifying revisions and ranges for Git](https://git-scm.com/docs/gitrevisions)
 
-## Sécurité
+### Sécurité
 
 - [Don't publicly expose .git or how we downloaded your website's sourcecode - An analysis of Alexa's 1M](https://en.internetwache.org/dont-publicly-expose-git-or-how-we-downloaded-your-websites-sourcecode-an-analysis-of-alexas-1m-28-07-2015/)
 
 Voir également : [Git](GIT).
 
-# Hardware / PC
+## Hardware / PC
+
 <span id="gldocs-hardware"></span>
 
-## Monter un PC
+### Monter un PC
 
 - [Userbenchmark](http://hdd.userbenchmark.com/)
 - [PC Custom Builder - Compatible Computer Hardware](http://www.pc-specs.com/pc-custom-builder)
 - [eXtreme Power Supply Calculator](http://outervision.com/power-supply-calculator)
 
-# Jeux et algorithmes
+## Jeux et algorithmes
+
 <span id="gldocs-games"></span>
 
-## Algorithmes
+### Algorithmes
 
 - [Map representations (From Amit’s Thoughts on Pathfinding)](http://theory.stanford.edu/%7Eamitp/GameProgramming/MapRepresentations.html)
 - [A Comparison of High-Level Approaches for Speeding Up Pathfinding](https://aaai.org/ocs/index.php/AIIDE/AIIDE10/paper/view/2139/2547)
 - [Fixing Pathfinding Once and For All](https://web.archive.org/web/20110723003329/http://www.ai-blog.net/archives/000152.html)
 
-## Emulations
+### Emulations
 
 - [RetroArch](https://www.retroarch.com/index.php?page=linux-instructions): un Linux embarquant un certain nombre d'émulateurs.
 - [recalboxOS (fr)](https://github.com/recalbox/recalbox-os/wiki/Home-%28FR%29)
-

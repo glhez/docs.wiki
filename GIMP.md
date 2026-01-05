@@ -1,5 +1,9 @@
 # The GIMP
 
+- [The GIMP](#the-gimp)
+  - [Installation de plugins (python-fu)](#installation-de-plugins-python-fu)
+  - [Tester un plugin](#tester-un-plugin)
+
 ## Installation de plugins (python-fu)
 
 - Copier les scripts dans: `%AppData%\GIMP\2.10\plug-ins`. La version doit probablement être changée.
@@ -14,7 +18,7 @@ Sous Windows, The GIMP ne fournit pas beaucoup d'indication sur un plugin qui é
 
 Il peut être utile de le tester avec Python sous Git for Windows:
 
-```
+```bash
 export PATH="/c/Program Files/GIMP 2/bin:$PATH"
 export PYTHONPATH="/c/Program Files/GIMP 2/lib/gimp/2.0/python"
 $ python gimp/toggle_path_visiblity.py

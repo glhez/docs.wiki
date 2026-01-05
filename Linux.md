@@ -1,13 +1,23 @@
-# Firefox / Iceweasel ~ Debian Wheezy
+# Linux
+
+- [Linux](#linux)
+  - [Firefox / Iceweasel ~ Debian Wheezy](#firefox--iceweasel--debian-wheezy)
+  - [Imprimantes sous Debian / Ubuntu](#imprimantes-sous-debian--ubuntu)
+  - [Afficher les caractères cachés avec `cat`](#afficher-les-caractères-cachés-avec-cat)
+  - [Convertir des noms de fichier non UTF-8 (typiquement provenant d'un vieux disques NTFS/FAT)](#convertir-des-noms-de-fichier-non-utf-8-typiquement-provenant-dun-vieux-disques-ntfsfat)
+  - [Convertir un disque en image de disque virtuelle VHD](#convertir-un-disque-en-image-de-disque-virtuelle-vhd)
+
+
+## Firefox / Iceweasel ~ Debian Wheezy
 
 En cas de souci graphique (texte avec rature rouge, jira affichant des rectangles blancs, etc...), lire ce
 [lien](http://www.waveguide.se/?article=speed-up-that-sluggish-iceweasel-firefox).
 
 Il y est notamment préconisé de changer `gfx.xrender.enabled` à `false` dans `about:config`.
 
-# Imprimantes sous Debian / Ubuntu
+## Imprimantes sous Debian / Ubuntu
 
-- Aller sur cette URL : http://localhost:631/admin
+- Aller sur cette URL : <http://localhost:631/admin>
 - Si ça rate, c'est que CUPS n'est pas installé. Veuillez lire cette [documentation](https://wiki.debian.org/fr/CUPS). Même si ça va se résumer à l'installation des paquets `cupsys-bsd`, `cupsys-driver-gimpprint` et `cupsomatic-ppd` pour faire rapide)
 - Cliquez sur le bouton Ajouter une imprimante
 - Tapez le compte `root` et son mot de passe (j'ai bien dit le root, pas votre utilisateur !). Je ne sais pas s'il y a moyen de le faire avec votre compte normal, la doc d'Ubuntu dit que si, mais l'expérience dit que non.
@@ -17,22 +27,20 @@ Il y est notamment préconisé de changer `gfx.xrender.enabled` à `false` dans 
 - Il vous faudra choisir la marque, qui sera _HP_. Puis cliquez sur _Continuer_.
 - Dans le modèle, sélectionnez _HP LaserJet P3010 Series Postscript (recommended)_ et enfin cliquez sur _Ajouter une imprimante_.
 
-# Afficher les caractères cachés avec `cat`
+## Afficher les caractères cachés avec `cat`
 
 `cat -A` pour afficher les caractères cachés avec `cat` (voir aussi doc sur vim).
 
+## Convertir des noms de fichier non UTF-8 (typiquement provenant d'un vieux disques NTFS/FAT)
 
-# Convertir des noms de fichier non UTF-8 (typiquement provenant d'un vieux disques NTFS/FAT)
-
-```
+```bash
 convmv -f cp1252 -t utf-8 -r *
 ```
 
-# Convertir un disque en image de disque virtuelle VHD
+## Convertir un disque en image de disque virtuelle VHD
 
 Lire [How to create VHD disk image from a Linux live system?](https://superuser.com/questions/410940/how-to-create-vhd-disk-image-from-a-linux-live-system#412495), la commande est la suivante :
 
-```
+```bash
 VBoxManage convertfromraw myfile.dd myfile.vhd --format VHD
 ```
-
